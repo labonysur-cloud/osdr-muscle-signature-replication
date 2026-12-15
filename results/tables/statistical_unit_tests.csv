@@ -1,0 +1,29 @@
+test,status,passed,detail
+BH vs scipy.stats.false_discovery_control,passed,True,
+BH vs statsmodels multipletests,passed,True,
+exact permutation vs brute force #0,passed,True,"{'difference': -0.0953389432103238, 'p_one_sided': 0.5714285714285714, 'p_two_sided': 0.9107142857142857, 'exact': True, 'n_allocations': 56, 'n_evaluated': 56, 'min_attainable_p_one_sided': 0.017857142857142856, 'min_attainable_p_two_sided': 0.017857142857142856, 'blocked': False}"
+exact permutation vs brute force #1,passed,True,"{'difference': -0.30433101466532086, 'p_one_sided': 0.8571428571428571, 'p_two_sided': 0.35714285714285715, 'exact': True, 'n_allocations': 56, 'n_evaluated': 56, 'min_attainable_p_one_sided': 0.017857142857142856, 'min_attainable_p_two_sided': 0.017857142857142856, 'blocked': False}"
+exact permutation vs brute force #2,passed,True,"{'difference': -0.8224297750732827, 'p_one_sided': 0.8571428571428571, 'p_two_sided': 0.2857142857142857, 'exact': True, 'n_allocations': 56, 'n_evaluated': 56, 'min_attainable_p_one_sided': 0.017857142857142856, 'min_attainable_p_two_sided': 0.017857142857142856, 'blocked': False}"
+exact permutation vs brute force #3,passed,True,"{'difference': 0.23910334970657035, 'p_one_sided': 0.42857142857142855, 'p_two_sided': 0.8571428571428571, 'exact': True, 'n_allocations': 56, 'n_evaluated': 56, 'min_attainable_p_one_sided': 0.017857142857142856, 'min_attainable_p_two_sided': 0.017857142857142856, 'blocked': False}"
+exact permutation vs brute force #4,passed,True,"{'difference': -0.5898867426524851, 'p_one_sided': 0.8035714285714286, 'p_two_sided': 0.44642857142857145, 'exact': True, 'n_allocations': 56, 'n_evaluated': 56, 'min_attainable_p_one_sided': 0.017857142857142856, 'min_attainable_p_two_sided': 0.017857142857142856, 'blocked': False}"
+blocked permutation vs brute force,passed,True,"{'difference': 0.10378421226190665, 'p_one_sided': 0.3333333333333333, 'p_two_sided': 0.8333333333333334, 'exact': True, 'n_allocations': 54, 'n_evaluated': 54, 'min_attainable_p_one_sided': 0.018518518518518517, 'min_attainable_p_two_sided': 0.018518518518518517, 'blocked': True}"
+"4v4 complete separation: one-sided 1/70, two-sided 2/70",passed,True,"{'difference': 4.0, 'p_one_sided': 0.014285714285714285, 'p_two_sided': 0.02857142857142857, 'exact': True, 'n_allocations': 70, 'n_evaluated': 70, 'min_attainable_p_one_sided': 0.014285714285714285, 'min_attainable_p_two_sided': 0.02857142857142857, 'blocked': False}"
+4v4 minimum attainable two-sided p = 2/70,passed,True,
+"reverse separation: one-sided p = 1, two-sided = 2/70",passed,True,
+fully confounded blocks give a single allocation,passed,True,
+AUC equals Mann-Whitney U/(mn),passed,True,
+AUC handles ties as 1/2,passed,True,
+Hedges g vs manual formula,passed,True,
+Hedges g CI brackets estimate,passed,True,"(-0.4854277414592046, 1.4141939829107526)"
+Hedges g CI ~ large-sample normal CI,passed,True,"(0.3442293101792503, 0.6252052753756673)"
+"Mann-Whitney null counts sum to C(m+n,m)",passed,True,
+HL 4v4 achieved confidence 68/70,passed,True,"{'hl_shift': 4.0, 'hl_ci_low': 1.0, 'hl_ci_high': 7.0, 'hl_ci_achieved_confidence': 0.9714285714285714, 'hl_max_attainable_confidence': 0.9714285714285714}"
+HL 2v4: 95% CI unattainable,passed,True,
+Newcombe AUC CI symmetric at 0.5,passed,True,"(0.27351558818989397, 0.726484411810106)"
+Newcombe AUC CI non-degenerate at AUC=1,passed,True,"(0.5822840455834578, 1.0)"
+Wilson CI vs statsmodels,passed,True,
+score vs pandas z-score; constant and NaN genes dropped,passed,True,
+empty signature returns n_used=0,passed,True,
+sample order invariance,passed,True,
+signature direction: swapping up/down negates score,passed,True,
+GPU float64 score equals CPU score,passed,True,6.245004513516506e-17

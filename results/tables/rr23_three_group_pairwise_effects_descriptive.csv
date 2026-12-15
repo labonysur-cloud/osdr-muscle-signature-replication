@@ -1,0 +1,25 @@
+key,signature,contrast,difference,hedges_g,hedges_g_ci_low,hedges_g_ci_high,auc,inference
+soleus_770,S1,Flight minus Habitat ground control,0.043715011787579305,0.251817120365796,-0.6362322124439743,1.132136938913965,0.5185185185185185,descriptive only: groups dissected on different days
+soleus_770,S1,Flight minus Vivarium ground control,-0.2577520078950622,-1.8535999181388714,-2.920862178485308,-0.7484020408916352,0.08641975308641975,descriptive only: groups dissected on different days
+soleus_770,S1,Habitat ground control minus Vivarium ground control,-0.3014670196826415,-1.7227947461954454,-2.764835470118404,-0.6437919208530067,0.08641975308641975,descriptive only: groups dissected on different days
+soleus_770,S2,Flight minus Habitat ground control,0.1761031039284277,1.597985534839809,0.5428679797324659,2.617284067424103,0.8888888888888888,descriptive only: groups dissected on different days
+soleus_770,S2,Flight minus Vivarium ground control,0.05697559866100468,0.41345693491827207,-0.484126893966017,1.298549463193667,0.6296296296296297,descriptive only: groups dissected on different days
+soleus_770,S2,Habitat ground control minus Vivarium ground control,-0.11912750526742302,-0.8424622008576433,-1.757013750386474,0.09568241945555661,0.2716049382716049,descriptive only: groups dissected on different days
+soleus_770,S3,Flight minus Habitat ground control,0.05606893152750352,0.5306403058754942,-0.3758862008368945,1.4213905779399478,0.6419753086419753,descriptive only: groups dissected on different days
+soleus_770,S3,Flight minus Vivarium ground control,-0.12670886900741157,-0.8156478882010816,-1.7276670719840315,0.11935189139616842,0.2716049382716049,descriptive only: groups dissected on different days
+soleus_770,S3,Habitat ground control minus Vivarium ground control,-0.1827778005349151,-1.204877907054191,-2.162038782035526,-0.217055068036128,0.18518518518518517,descriptive only: groups dissected on different days
+soleus_770,S1_noclock,Flight minus Habitat ground control,-0.012547688821652997,-0.06923215712833301,-0.9484208383534554,0.8121002912088592,0.4074074074074074,descriptive only: groups dissected on different days
+soleus_770,S1_noclock,Flight minus Vivarium ground control,-0.34195200842557494,-2.471411990652624,-3.6740478562765597,-1.2287093033259453,0.024691358024691357,descriptive only: groups dissected on different days
+soleus_770,S1_noclock,Habitat ground control minus Vivarium ground control,-0.32940431960392197,-1.8777695615653733,-2.9498394740318243,-0.767607632181924,0.07407407407407407,descriptive only: groups dissected on different days
+quad_666,S1,Flight minus Habitat ground control,-0.12334683903809517,-0.5324984535386602,-1.4233531685819711,0.37418323832477907,0.4074074074074074,descriptive only: groups dissected on different days
+quad_666,S1,Flight minus Vivarium ground control,-0.41715289660113986,-2.0935071581736024,-3.210384512083224,-0.9374353946939585,0.07407407407407407,descriptive only: groups dissected on different days
+quad_666,S1,Habitat ground control minus Vivarium ground control,-0.29380605756304473,-1.342054664057841,-2.319154308987568,-0.33220830581527855,0.14814814814814814,descriptive only: groups dissected on different days
+quad_666,S2,Flight minus Habitat ground control,-0.1629747300839954,-1.3079207251195262,-2.279875995016777,-0.30370786771762587,0.13580246913580246,descriptive only: groups dissected on different days
+quad_666,S2,Flight minus Vivarium ground control,-0.3092101240947378,-2.2403404011530554,-3.3895191293195714,-1.0514865326623082,0.0,descriptive only: groups dissected on different days
+quad_666,S2,Habitat ground control minus Vivarium ground control,-0.14623539401074243,-1.4357705663736573,-2.427595381453375,-0.4099544563702383,0.07407407407407407,descriptive only: groups dissected on different days
+quad_666,S3,Flight minus Habitat ground control,-0.26283621393981704,-1.6519585941785542,-2.6809272835350404,-0.5866496914537788,0.07407407407407407,descriptive only: groups dissected on different days
+quad_666,S3,Flight minus Vivarium ground control,-0.5281918161001027,-3.5183716091530934,-4.99357943652056,-2.004705698785275,0.0,descriptive only: groups dissected on different days
+quad_666,S3,Habitat ground control minus Vivarium ground control,-0.26535560216028564,-2.136764423936063,-3.263013743297126,-0.9711581778718366,0.024691358024691357,descriptive only: groups dissected on different days
+quad_666,S1_noclock,Flight minus Habitat ground control,-0.18622110519948118,-0.8163815524748664,-1.728468837949474,0.11870324529292321,0.38271604938271603,descriptive only: groups dissected on different days
+quad_666,S1_noclock,Flight minus Vivarium ground control,-0.5093326368563206,-2.6480765250825606,-3.893514044484102,-1.3625199027997088,0.037037037037037035,descriptive only: groups dissected on different days
+quad_666,S1_noclock,Habitat ground control minus Vivarium ground control,-0.3231115316568394,-1.51027447924794,-2.514414064614245,-0.4712541463746605,0.12345679012345678,descriptive only: groups dissected on different days

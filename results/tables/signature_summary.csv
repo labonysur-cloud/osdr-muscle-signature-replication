@@ -1,0 +1,5 @@
+signature,genes,up,down,clock_genes,missing_symbol
+S1,145,93,52,8,6
+S2,510,300,210,15,53
+S3,288,141,147,0,1
+S1_noclock,137,90,47,0,6

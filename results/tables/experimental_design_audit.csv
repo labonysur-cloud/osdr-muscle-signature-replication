@@ -1,0 +1,14 @@
+key,osd,n_samples,n_units,units_case,units_control,unit_sources,isa_matched,block_status,collection_columns,housing_columns,documented_note
+gastroc_101,OSD-101,12,12,6,6,isa_source_name,12,not_recorded,,Parameter Value[habitat],"RR-1 validation: 16-week female C57BL/6J, 37 d; carcasses preserved on orbit, dissected on ground; ground controls on a 4-day delay. Same animals across OSD-101/103/104/105."
+soleus_104,OSD-104,12,12,6,6,isa_source_name,12,not_recorded,,Parameter Value[habitat],
+quad_103,OSD-103,12,12,6,6,isa_source_name,12,not_recorded,,Parameter Value[habitat],
+ta_105,OSD-105,12,12,6,6,isa_source_name,12,not_recorded,,Parameter Value[habitat],
+quad_326,OSD-326,8,8,4,4,isa_source_name,8,not_recorded,,Parameter Value[habitat],RR-4: male C57BL/6J; 4 FLT vs 4 CTR randomly selected for RNA-seq; ground study offset by 5 days; euthanasia 24-28 d after launch (Chakraborty et al. 2020).
+soleus_770,OSD-770,18,18,9,9,isa_source_name,18,confounded,Comment[Euthanasia Date],Parameter Value[habitat],"RR-23: 38 d flight, live return 2021-01-13; Flight, Habitat GC and Vivarium GC dissected on 2021-01-14, -17 and -20 respectively (NASA study description)."
+quad_666,OSD-666,18,18,9,9,isa_source_name,18,confounded,Comment[Euthanasia Date],Parameter Value[habitat],RR-23: same animals/timeline as OSD-770 (quadriceps).
+hlu_876,OSD-876,6,6,2,4,isa_source_name,6,not_recorded,,,
+human_young,OSD-684,6,6,3,3,isa_source_name,6,not_recorded,,,
+human_old,OSD-684,6,6,3,3,isa_source_name,6,not_recorded,,,
+skin_243,OSD-243,19,19,9,10,isa_source_name,19,confounded,Comment[Euthanasia Date];Comment[Dissection Date],,
+liver_245,OSD-245,20,20,10,10,isa_source_name,20,confounded,Comment[Euthanasia Date];Comment[Dissection Date],,
+liver_379,OSD-379,20,20,10,10,isa_source_name,20,confounded,Comment[Euthanasia Dates];Comment[Dissection Dates],,

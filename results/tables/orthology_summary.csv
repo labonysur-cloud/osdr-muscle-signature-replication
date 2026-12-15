@@ -1,0 +1,8 @@
+gene_set,status,genes
+ORA background,no_human_ortholog,2427
+ORA background,non_one2one_only,511
+ORA background,not_in_release,38
+ORA background,one2one,11594
+S1,no_human_ortholog,14
+S1,non_one2one_only,1
+S1,one2one,130

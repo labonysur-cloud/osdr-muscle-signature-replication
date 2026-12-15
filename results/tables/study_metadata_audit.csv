@@ -1,0 +1,13 @@
+osd,mission_expected,organism_expected,mission_osdr,material_type,organism_osdr,study_title,mission_verified,organism_verified,status
+OSD-101,RR-1,Mus musculus,RR-1,"['Not Applicable', 'Left gastrocnemius']",Mus musculus,"Rodent Research-1 (RR1) NASA Validation Flight: Mouse left gastrocnemius muscle transcriptomic, proteomic, and epigenomic data",True,True,verified
+OSD-104,RR-1,Mus musculus,RR-1,Soleus-both sides,Mus musculus,Rodent Research-1 (RR1) NASA Validation Flight: Mouse soleus muscle transcriptomic and epigenomic data,True,True,verified
+OSD-103,RR-1,Mus musculus,RR-1,"['Not Applicable', 'Left quadriceps femoris']","['Not Applicable', 'Mus musculus']","Rodent Research-1 (RR1) NASA Validation Flight: Mouse quadriceps muscle transcriptomic, proteomic, and epigenomic data",True,True,verified
+OSD-105,RR-1,Mus musculus,RR-1,"['Not Applicable', 'Left tibialis anterior']","['Not Applicable', 'Mus musculus']","Rodent Research-1 (RR1) NASA Validation Flight: Mouse tibialis anterior muscle transcriptomic, proteomic, and epigenomic data",True,True,verified
+OSD-326,RR-4,Mus musculus,RR-4,Quadriceps femoris,Mus musculus,Gene-metabolite network linked to inhibited bioenergetics in association with spaceflight induced loss of quadriceps muscle,True,True,verified
+OSD-770,RR-23,Mus musculus,RR-23,Right soleus,Mus musculus,Transcriptional profiling of soleus muscle from mice flown on the RR-23 mission,True,True,verified
+OSD-666,RR-23,Mus musculus,RR-23,Right quadriceps femoris,Mus musculus,Transcriptional profiling of right quadriceps femoris muscle from mice flown on the RR-23 mission,True,True,verified
+OSD-876,,Mus musculus,Hindlimb_Unloading,Gastrocnemius,Mus musculus,Zfp697 is an RNA-binding protein that regulates skeletal muscle inflammation and remodeling,True,True,verified
+OSD-684,,Homo sapiens,CUBELAB,Myoblasts,Homo sapiens,Human skeletal muscle tissue chip autonomous payload reveals changes in fiber type and metabolic gene expression due to spaceflight,True,True,verified
+OSD-243,RR-6,Mus musculus,RR-6,dorsal skin,Mus musculus,Transcriptional analysis of dorsal skin from mice flown on the RR-6 mission,True,True,verified
+OSD-245,RR-6,Mus musculus,RR-6,Liver,Mus musculus,Transcriptional analysis of liver from mice flown on the RR-6 mission,True,True,verified
+OSD-379,RR-8,Mus musculus,RRRM-1 (RR-8),Left Lobe of the Liver,Mus musculus,Transcriptional profiling of livers from mice flown on Rodent Research Reference Mission-1 (RRRM-1),True,True,verified

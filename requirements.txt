@@ -1,0 +1,12 @@
+# Core analysis dependencies pinned to the verified run (20261215T113204Z_cd3e23, Python 3.13.16)
+numpy==2.1.3
+pandas==2.3.3
+scipy==1.16.3
+matplotlib==3.10.0
+requests==2.34.2
+
+# Optional / recommended extras used in the verified environment:
+# pyarrow==23.0.1        # faster CSV column loading (falls back to pandas C engine)
+# statsmodels            # optional unit-test cross-check for BH and Wilson CI
+# torch==2.11.0+cu130    # optional GPU vs CPU scoring benchmark only
+# jupyter                # to execute notebooks/osdr-muscle-signature-replication.ipynb locally

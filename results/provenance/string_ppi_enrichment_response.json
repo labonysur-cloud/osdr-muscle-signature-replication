@@ -1,0 +1,21 @@
+{
+  "version": [
+    {
+      "string_version": "12.5",
+      "stable_address": "https://version-12-5.string-db.org"
+    }
+  ],
+  "api": "https://version-12-5.string-db.org/api",
+  "required_score": 400,
+  "n_query_ids": 133,
+  "result": [
+    {
+      "number_of_nodes": 133,
+      "number_of_edges": 76,
+      "average_node_degree": 1.14,
+      "local_clustering_coefficient": 0.117,
+      "expected_number_of_edges": 33,
+      "p_value": 7.54e-11
+    }
+  ]
+}

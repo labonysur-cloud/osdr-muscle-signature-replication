@@ -227,12 +227,12 @@ S1 and S2 are derived within the same 12 animals, so their agreement is within-a
 ```
 osdr-muscle-signature-replication/
 ├── README.md
-├── LICENSE                        MIT (code)
+├── LICENSE                        MIT (code); CC BY 4.0 (results and supplementary)
 ├── CITATION.cff
 ├── requirements.txt               pinned versions from the verified run
 ├── .gitignore
 ├── notebooks/
-│   └── osdr_muscle_signature_replication.ipynb   complete deterministic pipeline
+│   └── osdr-muscle-signature-replication.ipynb   complete deterministic pipeline
 ├── results/                       unpacked output bundle of run 20261215T113204Z_cd3e23
 │   ├── REPORT.md                  machine-generated scientific run report
 │   ├── run_summary.json           versions, seed, hardware, configuration
@@ -259,7 +259,7 @@ Requirements: Python 3.13 (the verified run used 3.13.16), internet access to `o
 
 ### Option A: Kaggle or Colab
 
-1. Upload `notebooks/osdr_muscle_signature_replication.ipynb`, enable internet, and run all cells from a fresh kernel (Restart and Run All).
+1. Upload `notebooks/osdr-muscle-signature-replication.ipynb`, enable internet, and run all cells from a fresh kernel (Restart and Run All).
 2. On Kaggle the results archive is written to `/kaggle/working/osdr-muscle-signature-replication_RESULTS.zip`.
 
 ### Option B: local
@@ -271,7 +271,7 @@ python -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 cd notebooks
-jupyter nbconvert --to notebook --execute --inplace osdr_muscle_signature_replication.ipynb
+jupyter nbconvert --to notebook --execute --inplace osdr-muscle-signature-replication.ipynb
 ```
 
 Outside Kaggle the notebook writes to the current working directory (`astro_runs/<run id>/` and `osdr-muscle-signature-replication_RESULTS.zip`). Two environment variables are recognised: `ASTRO_WORK_DIR` (output location) and `ASTRO_CACHE_DIR` (download cache). These names are retained from an earlier internal project name.
@@ -352,7 +352,7 @@ Software: NumPy, pandas, SciPy, statsmodels, Matplotlib, requests, PyArrow, and 
 
 **Citation.** Use `CITATION.cff` (GitHub shows a "Cite this repository" button). After the first release is archived on Zenodo, add the DOI there and in the manuscript's Code availability and Data availability sections. Cite the manuscript once published.
 
-**License.** Code is released under the MIT License (see `LICENSE`). Derived tables and figures in `results/` and `supplementary/` are intended for reuse with attribution. Source data remain subject to the terms of NASA OSDR and the original investigators.
+**License.** Code is released under the MIT License (see `LICENSE`). Derived tables, figures, reports, provenance records, and supplementary outputs in `results/` and `supplementary/` are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0; see `LICENSE`). Source data remain subject to the terms of NASA OSDR and the original investigators.
 
 **Disclaimer.** This work is not endorsed by NASA or by the investigators who generated the source datasets. Results are research outputs on public data. They are not medical advice and make no clinical claim.
 

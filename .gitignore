@@ -1,0 +1,17 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+
+# Python / Jupyter artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Pipeline working directories, download caches, and transient archives
+astro_runs/
+astro_cache/
+astro_longevity_cache/
+*.zip.partial
+*_RESULTS.zip

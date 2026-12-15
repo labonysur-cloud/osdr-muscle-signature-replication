@@ -1,0 +1,16 @@
+quantity,this_run,reference_run,reproduced
+RR-1 universe,14570,14570,True
+S1 size,145,145,True
+S2 size,510,510,True
+S3 size,288,288,True
+S1 up/down,"(93, 52)","(93, 52)",True
+primary genes_used,144.0,144,True
+primary difference,0.48330307068129613,0.4833030706812962,True
+primary hedges_g,2.3878047589075853,2.387804758907586,True
+primary auc,1.0,1.0,True
+primary p_one_sided,0.014285714285714285,0.014285714285714285,True
+primary p_two_sided,0.02857142857142857,0.02857142857142857,True
+primary allocations,70.0,70,True
+human_young orthologs tested,126,126,True
+human_old orthologs tested,126,126,True
+S1 one-to-one orthologs,130,130,True

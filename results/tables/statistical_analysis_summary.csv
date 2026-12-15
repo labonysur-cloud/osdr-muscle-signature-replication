@@ -1,0 +1,13 @@
+family,tests,n_tests,correction,n_p_lt_0.05_after_correction,n_direction_reversed,n_alpha_unattainable
+F1_primary,"S1 score, RR-4 quadriceps",1.0,none (single pre-specified test),1.0,0.0,0.0
+F2_secondary_spaceflight,S2/S3 RR-4; S1/S2/S3 RR-23 soleus & quadriceps,8.0,BH within family,3.0,3.0,0.0
+F3_analogue,S1/S2/S3 hindlimb unloading,3.0,BH within family,0.0,3.0,3.0
+SENS_sensitivity,S1_noclock in each cohort,4.0,none; descriptive sensitivity,,3.0,1.0
+ORA_mouse_symbol,2 libraries x 3 lists,1401.0,BH within list x library (global BH as sensitivity),0.0,,
+ORA_orthology_one2one,2 libraries x 3 lists,18210.0,BH within list x library (global BH as sensitivity),2.0,,
+ORA_uppercase_symbol_legacy,2 libraries x 3 lists,18420.0,BH within list x library (global BH as sensitivity),5.0,,
+DESCRIPTIVE,gene-level direction agreement,,descriptive; Wilson CI; no gene-set p-values,,,
+DESCRIPTIVE,RR-23 three-group,,descriptive; groups dissected on different days,,,
+DESCRIPTIVE,human tissue-chip,,descriptive; in vitro; 3 vs 3,,,
+DESCRIPTIVE,STRING,,database prior; exploratory,,,
+DESCRIPTIVE,circadian antiphase index,,descriptive,,,

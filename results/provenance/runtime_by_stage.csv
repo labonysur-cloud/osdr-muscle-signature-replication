@@ -1,0 +1,17 @@
+stage,seconds,status
+metadata_verification,0.624,ok
+download,40.56,ok
+parse_and_qc,7.602,ok
+design_audit,0.229,ok
+signature_construction,0.196,ok
+statistical_unit_tests,1.243,ok
+sample_scoring_and_inference,1.072,ok
+descriptive_analyses,0.919,ok
+orthology,29.003,ok
+enrichment,3.733,ok
+string,15.438,ok
+figures,13.427,ok
+gpu_benchmark,0.143,ok
+report,0.053,ok
+provenance,0.013,ok
+validation,0.147,ok

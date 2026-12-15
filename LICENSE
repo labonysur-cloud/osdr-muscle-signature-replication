@@ -1,6 +1,6 @@
-MIT License
+MIT License (Code)
 
-Copyright (c) 2026 Labony Sur
+Copyright (c) 2026 Labony Sur, Souvik Sen, Aupurba Sarker
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,17 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+--------------------------------------------------------------------------------
+
+Creative Commons Attribution 4.0 International (CC BY 4.0) (Results & Supplementary Data)
+
+All derived tables, figures, reports, provenance records, and supplementary data
+files under `results/` and `supplementary/` are licensed under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0). To view a copy of
+this license, visit https://creativecommons.org/licenses/by/4.0/ .
+
+Source transcriptomic and metadata files downloaded from the NASA Open Science
+Data Repository (OSDR) / GeneLab, as well as third-party gene-set and database
+resources (Ensembl, Enrichr, STRING, GEO), remain subject to the respective
+terms of NASA OSDR, the original investigators, and those resource providers.

@@ -1,0 +1,14 @@
+key,reason,genes
+gastroc_101,missing_padj,8592
+hlu_876,missing_padj,7199
+human_old,missing_padj,3983
+human_young,missing_padj,3983
+liver_245,missing_padj,5821
+liver_379,missing_padj,17798
+quad_103,missing_padj,7120
+quad_326,missing_padj,9371
+quad_666,missing_padj,3330
+skin_243,missing_padj,5327
+soleus_104,missing_padj,3122
+soleus_770,missing_padj,4201
+ta_105,missing_padj,7085

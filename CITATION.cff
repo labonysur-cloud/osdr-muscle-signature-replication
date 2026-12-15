@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software or derived outputs, please cite it using the metadata below."
+title: "osdr-muscle-signature-replication: Limited cross-mission reproducibility and muscle-dependent heterogeneity of a spaceflight-associated skeletal-muscle transcriptomic signature in mice"
+type: software
+authors:
+  - family-names: Sur
+    given-names: Labony
+  - family-names: Sen
+    given-names: Souvik
+  - family-names: Sarker
+    given-names: Aupurba
+version: "2026-12-15"
+date-released: "2026-12-15"
+license: MIT
+keywords:
+  - spaceflight
+  - skeletal muscle
+  - transcriptomics
+  - NASA OSDR
+  - GeneLab
+  - reproducibility
+  - circadian rhythm
+abstract: >-
+  A fixed-signature, design-aware secondary analysis of a spaceflight-associated
+  skeletal-muscle transcriptomic signature in mice, derived from Rodent Research-1
+  (RR-1) gastrocnemius and soleus RNA-seq data and evaluated across independent
+  NASA Open Science Data Repository (OSDR) missions (RR-4, RR-23), a hindlimb-unloading
+  analogue (OSD-876), and a human skeletal-muscle tissue-chip payload (OSD-684).

@@ -1,0 +1,4 @@
+level,stage,message,utc
+WARNING,sample_qc,"soleus_770/RR23_R-SLS_FLT_F3: low inter-sample correlation (robust z=-8.8); retained, flagged",2026-12-15T11:33:02+00:00
+WARNING,sample_qc,"soleus_770/RR23_R-SLS_FLT_F9: low inter-sample correlation (robust z=-4.6); retained, flagged",2026-12-15T11:33:02+00:00
+LIMITATION,design,"Tissues within RR-1 (and within RR-23) share animals; cross-tissue concordance is within-animal, not independent replication",2026-12-15T11:33:02+00:00

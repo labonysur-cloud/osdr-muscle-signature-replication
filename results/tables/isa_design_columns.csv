@@ -1,0 +1,61 @@
+osd,column,n_unique,example_values
+OSD-101,Factor Value[Spaceflight],3,Ground Control;Space Flight;Not Applicable
+OSD-101,Parameter Value[habitat],2,Rodent Habitat;Not Applicable
+OSD-101,Parameter Value[Euthanasia Chemical],2,Euthasol;Not Applicable
+OSD-104,Factor Value[Spaceflight],2,Ground Control;Space Flight
+OSD-104,Parameter Value[habitat],1,Rodent Habitat
+OSD-104,Parameter Value[Euthanasia Method],1,Euthasol
+OSD-103,Factor Value[Spaceflight],3,Space Flight;Ground Control;Not Applicable
+OSD-103,Parameter Value[habitat],2,Rodent Habitat;Not Applicable
+OSD-103,Parameter Value[Euthanasia Method],2,Euthasol;Not Applicable
+OSD-105,Factor Value[Spaceflight],3,Ground Control;Space Flight;Not Applicable
+OSD-105,Parameter Value[habitat],2,Rodent Habitat;Not Applicable
+OSD-105,Parameter Value[Euthanasia Method],2,Euthasol;Not Applicable
+OSD-326,Factor Value[Spaceflight],2,Ground Control;Space Flight
+OSD-326,Parameter Value[habitat],1,Rodent Habitat
+OSD-326,Parameter Value[Age at Euthanasia],1,~ 13
+OSD-326,Parameter Value[Euthanasia Method],1,ketamine/xylazine IP
+OSD-770,Factor Value[Spaceflight],3,Space Flight;Ground Control;Vivarium Control
+OSD-770,Parameter Value[habitat],2,Rodent Flight Hardware (Transporter and Habitat);Standard Vivarium Cage
+OSD-770,Parameter Value[Euthanasia Method],1,"Bilateral thoracotomy with sedation, Cardiac puncture, Inhalation of Isoflurane"
+OSD-770,Parameter Value[Age at Euthanasia],1,22 - 23
+OSD-770,Parameter Value[Body Weight upon Euthanasia],26,35.9;33.5;27.3;33.9;29.9
+OSD-770,Comment[Euthanasia Date],3,14-Jan-2021;17-Jan-2021;20-Jan-2021
+OSD-666,Factor Value[Spaceflight],3,Space Flight;Ground Control;Vivarium Control
+OSD-666,Parameter Value[habitat],2,Rodent Flight Hardware (Transporter and Habitat);Vivarium Cage
+OSD-666,Parameter Value[Euthanasia Method],1,"Bilateral thoracotomy with sedation, Cardiac puncture, Inhalation of Isoflurane"
+OSD-666,Parameter Value[Age at Euthanasia],1,22-23
+OSD-666,Parameter Value[Body Weight upon Euthanasia],26,35.9;33.5;27.3;33.9;29.9
+OSD-666,Comment[Euthanasia Date],3,14-Jan-2021;17-Jan-2021;20-Jan-2021
+OSD-876,Factor Value[Hindlimb Unloading],3,Normally Loaded Control;Hindlimb Unloaded and Reloaded;Hindlimb Unloaded
+OSD-684,Factor Value[Donor Age],2,21-40;65-80
+OSD-684,Factor Value[Spaceflight],2,Ground Control;Space Flight
+OSD-684,Parameter Value[Pre-Flight Growth Time],1,6
+OSD-684,Factor Value[Donor Age],2,21-40;65-80
+OSD-684,Factor Value[Spaceflight],2,Ground Control;Space Flight
+OSD-684,Parameter Value[Pre-Flight Growth Time],1,6
+OSD-243,Factor Value[Spaceflight],3,Basal Control;Ground Control;Space Flight
+OSD-243,Factor Value[Duration],3,1;~30;~60
+OSD-243,Factor Value[Euthanasia Location],2,On Earth;On ISS
+OSD-243,Factor Value[Dissection Condition],2,Upon euthanasia;Carcass
+OSD-243,Parameter Value[Euthanasia Method],2,"Isoflurane, Thoracotomy, Cardiac Puncture;Ketamine/Xylazine/Acepromazine, Thoracotomy, Cardiac Puncture"
+OSD-243,Comment[Launch Date],3,09-Dec-2017;12-Dec-2017;15-Dec-2017
+OSD-243,Comment[Euthanasia Date],5,09-Dec-2017;16-Jan-2018;17-Jan-2018;03-Feb-2018;06-Feb-2018
+OSD-243,Comment[Dissection Date],6,09-Dec-2017;16-Jan-2018;17-Jan-2018;22-May-2018;23-May-2018
+OSD-245,Factor Value[Spaceflight],3,Basal Control;Ground Control;Space Flight
+OSD-245,Factor Value[Duration],3,0;~30;~60
+OSD-245,Factor Value[Euthanasia Location],2,On Earth;On ISS
+OSD-245,Factor Value[Dissection Condition],2,Upon euthanasia;Carcass
+OSD-245,Parameter Value[Euthanasia Method],2,"Isoflurane, Thoracotomy, Cardiac Puncture;Ketamine/Xylazine/Acepromazine, Thoracotomy, Cardiac Puncture"
+OSD-245,Comment[Launch Date],3,09-Dec-2017;12-Dec-2017;15-Dec-2017
+OSD-245,Comment[Euthanasia Date],5,09-Dec-2017;16-Jan-2018;17-Jan-2018;03-Feb-2018 to 06-Feb-2018;06-Feb-2018 to 09-Feb-2018
+OSD-245,Comment[Dissection Date],8,09-Dec-2017;16-Jan-2018;17-Jan-2018;21-May-2018;22-May-2018
+OSD-379,Factor Value[Spaceflight],4,Basal Control;Space Flight;Ground Control;Vivarium Control
+OSD-379,Factor Value[Duration],5,0;22 to 23;~40;24;23
+OSD-379,Factor Value[Euthanasia Location],2,On Earth;On ISS
+OSD-379,Factor Value[Dissection Condition],2,Carcass;Upon euthanasia
+OSD-379,Factor Value[Age],2,32;10 to 12
+OSD-379,Comment[LAR Animal Receipt Date at Scrippts],2,Not applicable;15-Jan-19
+OSD-379,Comment[Euthanasia Dates],8,6-Dec-18;5-Dec-18 to 6-Dec-18;27-Dec-18 to 28-Dec-18;16-Jan-19;29-Dec-18
+OSD-379,Comment[Dissection Dates],8,9-Dec-19 and 7-Jan-20 to 9-Jan-20;5-Dec-18 to 6-Dec-18;27-Dec-18 to 28-Dec-18 and 7-Jan-20 to 9-Jan-20;16-Jan-19;29-Dec-18 and 7-Jan-20 to 9-Jan-20
+OSD-379,Parameter Value[Euthanasia Method],1,ketamine/xylazine overdose and exsanguination/double thoracotomy

@@ -1,0 +1,170 @@
+key,osd,sample_id,group,isa_match,isa_sample_name,unit_id,unit_source,collection_block,housing
+gastroc_101,OSD-101,Mmus_C57-6J_GST_FLT_Rep1_M23,case,sample_name_exact,Mmus_C57-6J_GST_FLT_Rep1_M23,RR1_FLT_M23,isa_source_name,,Rodent Habitat
+gastroc_101,OSD-101,Mmus_C57-6J_GST_FLT_Rep2_M24,case,sample_name_exact,Mmus_C57-6J_GST_FLT_Rep2_M24,RR1_FLT_M24,isa_source_name,,Rodent Habitat
+gastroc_101,OSD-101,Mmus_C57-6J_GST_FLT_Rep3_M25,case,sample_name_exact,Mmus_C57-6J_GST_FLT_Rep3_M25,RR1_FLT_M25,isa_source_name,,Rodent Habitat
+gastroc_101,OSD-101,Mmus_C57-6J_GST_FLT_Rep4_M26,case,sample_name_exact,Mmus_C57-6J_GST_FLT_Rep4_M26,RR1_FLT_M26,isa_source_name,,Rodent Habitat
+gastroc_101,OSD-101,Mmus_C57-6J_GST_FLT_Rep5_M27,case,sample_name_exact,Mmus_C57-6J_GST_FLT_Rep5_M27,RR1_FLT_M27,isa_source_name,,Rodent Habitat
+gastroc_101,OSD-101,Mmus_C57-6J_GST_FLT_Rep6_M28,case,sample_name_exact,Mmus_C57-6J_GST_FLT_Rep6_M28,RR1_FLT_M28,isa_source_name,,Rodent Habitat
+gastroc_101,OSD-101,Mmus_C57-6J_GST_GC_Rep1_M33,control,sample_name_exact,Mmus_C57-6J_GST_GC_Rep1_M33,RR1_GC_M33,isa_source_name,,Rodent Habitat
+gastroc_101,OSD-101,Mmus_C57-6J_GST_GC_Rep2_M34,control,sample_name_exact,Mmus_C57-6J_GST_GC_Rep2_M34,RR1_GC_M34,isa_source_name,,Rodent Habitat
+gastroc_101,OSD-101,Mmus_C57-6J_GST_GC_Rep3_M35,control,sample_name_exact,Mmus_C57-6J_GST_GC_Rep3_M35,RR1_GC_M35,isa_source_name,,Rodent Habitat
+gastroc_101,OSD-101,Mmus_C57-6J_GST_GC_Rep4_M36,control,sample_name_exact,Mmus_C57-6J_GST_GC_Rep4_M36,RR1_GC_M36,isa_source_name,,Rodent Habitat
+gastroc_101,OSD-101,Mmus_C57-6J_GST_GC_Rep5_M37,control,sample_name_exact,Mmus_C57-6J_GST_GC_Rep5_M37,RR1_GC_M37,isa_source_name,,Rodent Habitat
+gastroc_101,OSD-101,Mmus_C57-6J_GST_GC_Rep6_M38,control,sample_name_exact,Mmus_C57-6J_GST_GC_Rep6_M38,RR1_GC_M38,isa_source_name,,Rodent Habitat
+soleus_104,OSD-104,Mmus_C57-6J_SLS_FLT_Rep1_M23,case,sample_name_exact,Mmus_C57-6J_SLS_FLT_Rep1_M23,RR1_FLT_M23,isa_source_name,,Rodent Habitat
+soleus_104,OSD-104,Mmus_C57-6J_SLS_FLT_Rep2_M24,case,sample_name_exact,Mmus_C57-6J_SLS_FLT_Rep2_M24,RR1_FLT_M24,isa_source_name,,Rodent Habitat
+soleus_104,OSD-104,Mmus_C57-6J_SLS_FLT_Rep3_M25,case,sample_name_exact,Mmus_C57-6J_SLS_FLT_Rep3_M25,RR1_FLT_M25,isa_source_name,,Rodent Habitat
+soleus_104,OSD-104,Mmus_C57-6J_SLS_FLT_Rep4_M26,case,sample_name_exact,Mmus_C57-6J_SLS_FLT_Rep4_M26,RR1_FLT_M26,isa_source_name,,Rodent Habitat
+soleus_104,OSD-104,Mmus_C57-6J_SLS_FLT_Rep5_M27,case,sample_name_exact,Mmus_C57-6J_SLS_FLT_Rep5_M27,RR1_FLT_M27,isa_source_name,,Rodent Habitat
+soleus_104,OSD-104,Mmus_C57-6J_SLS_FLT_Rep6_M28,case,sample_name_exact,Mmus_C57-6J_SLS_FLT_Rep6_M28,RR1_FLT_M28,isa_source_name,,Rodent Habitat
+soleus_104,OSD-104,Mmus_C57-6J_SLS_GC_Rep1_M33,control,sample_name_exact,Mmus_C57-6J_SLS_GC_Rep1_M33,RR1_GC_M33,isa_source_name,,Rodent Habitat
+soleus_104,OSD-104,Mmus_C57-6J_SLS_GC_Rep2_M34,control,sample_name_exact,Mmus_C57-6J_SLS_GC_Rep2_M34,RR1_GC_M34,isa_source_name,,Rodent Habitat
+soleus_104,OSD-104,Mmus_C57-6J_SLS_GC_Rep3_M35,control,sample_name_exact,Mmus_C57-6J_SLS_GC_Rep3_M35,RR1_GC_M35,isa_source_name,,Rodent Habitat
+soleus_104,OSD-104,Mmus_C57-6J_SLS_GC_Rep4_M36,control,sample_name_exact,Mmus_C57-6J_SLS_GC_Rep4_M36,RR1_GC_M36,isa_source_name,,Rodent Habitat
+soleus_104,OSD-104,Mmus_C57-6J_SLS_GC_Rep5_M37,control,sample_name_exact,Mmus_C57-6J_SLS_GC_Rep5_M37,RR1_GC_M37,isa_source_name,,Rodent Habitat
+soleus_104,OSD-104,Mmus_C57-6J_SLS_GC_Rep6_M38,control,sample_name_exact,Mmus_C57-6J_SLS_GC_Rep6_M38,RR1_GC_M38,isa_source_name,,Rodent Habitat
+quad_103,OSD-103,Mmus_C57-6J_Quad_FLT_Rep1_M23,case,sample_name_exact,Mmus_C57-6J_Quad_FLT_Rep1_M23,RR1_FLT_M23,isa_source_name,,Rodent Habitat
+quad_103,OSD-103,Mmus_C57-6J_Quad_FLT_Rep2_M24,case,sample_name_exact,Mmus_C57-6J_Quad_FLT_Rep2_M24,RR1_FLT_M24,isa_source_name,,Rodent Habitat
+quad_103,OSD-103,Mmus_C57-6J_Quad_FLT_Rep3_M25,case,sample_name_exact,Mmus_C57-6J_Quad_FLT_Rep3_M25,RR1_FLT_M25,isa_source_name,,Rodent Habitat
+quad_103,OSD-103,Mmus_C57-6J_Quad_FLT_Rep4_M26,case,sample_name_exact,Mmus_C57-6J_Quad_FLT_Rep4_M26,RR1_FLT_M26,isa_source_name,,Rodent Habitat
+quad_103,OSD-103,Mmus_C57-6J_Quad_FLT_Rep5_M27,case,sample_name_exact,Mmus_C57-6J_Quad_FLT_Rep5_M27,RR1_FLT_M27,isa_source_name,,Rodent Habitat
+quad_103,OSD-103,Mmus_C57-6J_Quad_FLT_Rep6_M28,case,sample_name_exact,Mmus_C57-6J_Quad_FLT_Rep6_M28,RR1_FLT_M28,isa_source_name,,Rodent Habitat
+quad_103,OSD-103,Mmus_C57-6J_Quad_GC_Rep1_M33,control,sample_name_exact,Mmus_C57-6J_Quad_GC_Rep1_M33,RR1_GC_M33,isa_source_name,,Rodent Habitat
+quad_103,OSD-103,Mmus_C57-6J_Quad_GC_Rep2_M34,control,sample_name_exact,Mmus_C57-6J_Quad_GC_Rep2_M34,RR1_GC_M34,isa_source_name,,Rodent Habitat
+quad_103,OSD-103,Mmus_C57-6J_Quad_GC_Rep3_M35,control,sample_name_exact,Mmus_C57-6J_Quad_GC_Rep3_M35,RR1_GC_M35,isa_source_name,,Rodent Habitat
+quad_103,OSD-103,Mmus_C57-6J_Quad_GC_Rep4_M36,control,sample_name_exact,Mmus_C57-6J_Quad_GC_Rep4_M36,RR1_GC_M36,isa_source_name,,Rodent Habitat
+quad_103,OSD-103,Mmus_C57-6J_Quad_GC_Rep5_M37,control,sample_name_exact,Mmus_C57-6J_Quad_GC_Rep5_M37,RR1_GC_M37,isa_source_name,,Rodent Habitat
+quad_103,OSD-103,Mmus_C57-6J_Quad_GC_Rep6_M38,control,sample_name_exact,Mmus_C57-6J_Quad_GC_Rep6_M38,RR1_GC_M38,isa_source_name,,Rodent Habitat
+ta_105,OSD-105,Mmus_C57-6J_TA_FLT_Rep1_M23,case,sample_name_exact,Mmus_C57-6J_TA_FLT_Rep1_M23,RR1_FLT_M23,isa_source_name,,Rodent Habitat
+ta_105,OSD-105,Mmus_C57-6J_TA_FLT_Rep2_M24,case,sample_name_exact,Mmus_C57-6J_TA_FLT_Rep2_M24,RR1_FLT_M24,isa_source_name,,Rodent Habitat
+ta_105,OSD-105,Mmus_C57-6J_TA_FLT_Rep3_M25,case,sample_name_exact,Mmus_C57-6J_TA_FLT_Rep3_M25,RR1_FLT_M25,isa_source_name,,Rodent Habitat
+ta_105,OSD-105,Mmus_C57-6J_TA_FLT_Rep4_M26,case,sample_name_exact,Mmus_C57-6J_TA_FLT_Rep4_M26,RR1_FLT_M26,isa_source_name,,Rodent Habitat
+ta_105,OSD-105,Mmus_C57-6J_TA_FLT_Rep5_M27,case,sample_name_exact,Mmus_C57-6J_TA_FLT_Rep5_M27,RR1_FLT_M27,isa_source_name,,Rodent Habitat
+ta_105,OSD-105,Mmus_C57-6J_TA_FLT_Rep6_M28,case,sample_name_exact,Mmus_C57-6J_TA_FLT_Rep6_M28,RR1_FLT_M28,isa_source_name,,Rodent Habitat
+ta_105,OSD-105,Mmus_C57-6J_TA_GC_Rep1_M33,control,sample_name_exact,Mmus_C57-6J_TA_GC_Rep1_M33,RR1_GC_M33,isa_source_name,,Rodent Habitat
+ta_105,OSD-105,Mmus_C57-6J_TA_GC_Rep2_M34,control,sample_name_exact,Mmus_C57-6J_TA_GC_Rep2_M34,RR1_GC_M34,isa_source_name,,Rodent Habitat
+ta_105,OSD-105,Mmus_C57-6J_TA_GC_Rep3_M35,control,sample_name_exact,Mmus_C57-6J_TA_GC_Rep3_M35,RR1_GC_M35,isa_source_name,,Rodent Habitat
+ta_105,OSD-105,Mmus_C57-6J_TA_GC_Rep4_M36,control,sample_name_exact,Mmus_C57-6J_TA_GC_Rep4_M36,RR1_GC_M36,isa_source_name,,Rodent Habitat
+ta_105,OSD-105,Mmus_C57-6J_TA_GC_Rep5_M37,control,sample_name_exact,Mmus_C57-6J_TA_GC_Rep5_M37,RR1_GC_M37,isa_source_name,,Rodent Habitat
+ta_105,OSD-105,Mmus_C57-6J_TA_GC_Rep6_M38,control,sample_name_exact,Mmus_C57-6J_TA_GC_Rep6_M38,RR1_GC_M38,isa_source_name,,Rodent Habitat
+quad_326,OSD-326,SRR11148757,case,sample_name_exact,SRR11148757,RR-4_NSF9-W,isa_source_name,,Rodent Habitat
+quad_326,OSD-326,SRR11148758,case,sample_name_exact,SRR11148758,RR-4_NSF8-W,isa_source_name,,Rodent Habitat
+quad_326,OSD-326,SRR11148759,case,sample_name_exact,SRR11148759,RR-4_NSF6-W,isa_source_name,,Rodent Habitat
+quad_326,OSD-326,SRR11148760,case,sample_name_exact,SRR11148760,RR-4_NSF4-W,isa_source_name,,Rodent Habitat
+quad_326,OSD-326,SRR11148753,control,sample_name_exact,SRR11148753,RR-4_NSG5-W,isa_source_name,,Rodent Habitat
+quad_326,OSD-326,SRR11148754,control,sample_name_exact,SRR11148754,RR-4_NSG4-W,isa_source_name,,Rodent Habitat
+quad_326,OSD-326,SRR11148755,control,sample_name_exact,SRR11148755,RR-4_NSG3-W,isa_source_name,,Rodent Habitat
+quad_326,OSD-326,SRR11148756,control,sample_name_exact,SRR11148756,RR-4_NSG2-W,isa_source_name,,Rodent Habitat
+soleus_770,OSD-770,RR23_R-SLS_FLT_F1_techrep1,case,sample_name_exact,RR23_R-SLS_FLT_F1_techrep1,RR-23_F1,isa_source_name,14-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+soleus_770,OSD-770,RR23_R-SLS_FLT_F2,case,sample_name_exact,RR23_R-SLS_FLT_F2,RR-23_F2,isa_source_name,14-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+soleus_770,OSD-770,RR23_R-SLS_FLT_F3,case,sample_name_exact,RR23_R-SLS_FLT_F3,RR-23_F3,isa_source_name,14-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+soleus_770,OSD-770,RR23_R-SLS_FLT_F4,case,sample_name_exact,RR23_R-SLS_FLT_F4,RR-23_F4,isa_source_name,14-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+soleus_770,OSD-770,RR23_R-SLS_FLT_F5,case,sample_name_exact,RR23_R-SLS_FLT_F5,RR-23_F5,isa_source_name,14-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+soleus_770,OSD-770,RR23_R-SLS_FLT_F6,case,sample_name_exact,RR23_R-SLS_FLT_F6,RR-23_F6,isa_source_name,14-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+soleus_770,OSD-770,RR23_R-SLS_FLT_F7,case,sample_name_exact,RR23_R-SLS_FLT_F7,RR-23_F7,isa_source_name,14-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+soleus_770,OSD-770,RR23_R-SLS_FLT_F8,case,sample_name_exact,RR23_R-SLS_FLT_F8,RR-23_F8,isa_source_name,14-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+soleus_770,OSD-770,RR23_R-SLS_FLT_F9,case,sample_name_exact,RR23_R-SLS_FLT_F9,RR-23_F9,isa_source_name,14-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+soleus_770,OSD-770,RR23_R-SLS_GC_G1_techrep1,control,sample_name_exact,RR23_R-SLS_GC_G1_techrep1,RR-23_GC1,isa_source_name,17-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+soleus_770,OSD-770,RR23_R-SLS_GC_G2,control,sample_name_exact,RR23_R-SLS_GC_G2,RR-23_GC2,isa_source_name,17-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+soleus_770,OSD-770,RR23_R-SLS_GC_G3,control,sample_name_exact,RR23_R-SLS_GC_G3,RR-23_GC3,isa_source_name,17-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+soleus_770,OSD-770,RR23_R-SLS_GC_G4,control,sample_name_exact,RR23_R-SLS_GC_G4,RR-23_GC4,isa_source_name,17-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+soleus_770,OSD-770,RR23_R-SLS_GC_G5,control,sample_name_exact,RR23_R-SLS_GC_G5,RR-23_GC5,isa_source_name,17-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+soleus_770,OSD-770,RR23_R-SLS_GC_G6,control,sample_name_exact,RR23_R-SLS_GC_G6,RR-23_GC6,isa_source_name,17-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+soleus_770,OSD-770,RR23_R-SLS_GC_G7,control,sample_name_exact,RR23_R-SLS_GC_G7,RR-23_GC7,isa_source_name,17-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+soleus_770,OSD-770,RR23_R-SLS_GC_G8,control,sample_name_exact,RR23_R-SLS_GC_G8,RR-23_GC8,isa_source_name,17-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+soleus_770,OSD-770,RR23_R-SLS_GC_G9,control,sample_name_exact,RR23_R-SLS_GC_G9,RR-23_GC9,isa_source_name,17-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+quad_666,OSD-666,RR23_R-Quad_FLT_F1_techrep1,case,sample_name_exact,RR23_R-Quad_FLT_F1_techrep1,RR-23_F1,isa_source_name,14-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+quad_666,OSD-666,RR23_R-Quad_FLT_F2,case,sample_name_exact,RR23_R-Quad_FLT_F2,RR-23_F2,isa_source_name,14-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+quad_666,OSD-666,RR23_R-Quad_FLT_F3,case,sample_name_exact,RR23_R-Quad_FLT_F3,RR-23_F3,isa_source_name,14-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+quad_666,OSD-666,RR23_R-Quad_FLT_F4,case,sample_name_exact,RR23_R-Quad_FLT_F4,RR-23_F4,isa_source_name,14-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+quad_666,OSD-666,RR23_R-Quad_FLT_F5,case,sample_name_exact,RR23_R-Quad_FLT_F5,RR-23_F5,isa_source_name,14-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+quad_666,OSD-666,RR23_R-Quad_FLT_F6,case,sample_name_exact,RR23_R-Quad_FLT_F6,RR-23_F6,isa_source_name,14-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+quad_666,OSD-666,RR23_R-Quad_FLT_F7,case,sample_name_exact,RR23_R-Quad_FLT_F7,RR-23_F7,isa_source_name,14-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+quad_666,OSD-666,RR23_R-Quad_FLT_F8,case,sample_name_exact,RR23_R-Quad_FLT_F8,RR-23_F8,isa_source_name,14-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+quad_666,OSD-666,RR23_R-Quad_FLT_F9,case,sample_name_exact,RR23_R-Quad_FLT_F9,RR-23_F9,isa_source_name,14-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+quad_666,OSD-666,RR23_R-Quad_GC_G1_techrep1,control,sample_name_exact,RR23_R-Quad_GC_G1_techrep1,RR-23_GC1,isa_source_name,17-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+quad_666,OSD-666,RR23_R-Quad_GC_G2,control,sample_name_exact,RR23_R-Quad_GC_G2,RR-23_GC2,isa_source_name,17-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+quad_666,OSD-666,RR23_R-Quad_GC_G3,control,sample_name_exact,RR23_R-Quad_GC_G3,RR-23_GC3,isa_source_name,17-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+quad_666,OSD-666,RR23_R-Quad_GC_G4,control,sample_name_exact,RR23_R-Quad_GC_G4,RR-23_GC4,isa_source_name,17-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+quad_666,OSD-666,RR23_R-Quad_GC_G5,control,sample_name_exact,RR23_R-Quad_GC_G5,RR-23_GC5,isa_source_name,17-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+quad_666,OSD-666,RR23_R-Quad_GC_G6,control,sample_name_exact,RR23_R-Quad_GC_G6,RR-23_GC6,isa_source_name,17-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+quad_666,OSD-666,RR23_R-Quad_GC_G7,control,sample_name_exact,RR23_R-Quad_GC_G7,RR-23_GC7,isa_source_name,17-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+quad_666,OSD-666,RR23_R-Quad_GC_G8,control,sample_name_exact,RR23_R-Quad_GC_G8,RR-23_GC8,isa_source_name,17-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+quad_666,OSD-666,RR23_R-Quad_GC_G9,control,sample_name_exact,RR23_R-Quad_GC_G9,RR-23_GC9,isa_source_name,17-Jan-2021,Rodent Flight Hardware (Transporter and Habitat)
+hlu_876,OSD-876,GSM7594883,case,sample_name_exact,GSM7594883,GSM7594883,isa_source_name,,
+hlu_876,OSD-876,GSM7594884,case,sample_name_exact,GSM7594884,GSM7594884,isa_source_name,,
+hlu_876,OSD-876,GSM7594876,control,sample_name_exact,GSM7594876,GSM7594876,isa_source_name,,
+hlu_876,OSD-876,GSM7594877,control,sample_name_exact,GSM7594877,GSM7594877,isa_source_name,,
+hlu_876,OSD-876,GSM7594878,control,sample_name_exact,GSM7594878,GSM7594878,isa_source_name,,
+hlu_876,OSD-876,GSM7594879,control,sample_name_exact,GSM7594879,GSM7594879,isa_source_name,,
+human_young,OSD-684,GSM7469197,case,sample_name_exact,GSM7469197,YA-NOES-1,isa_source_name,,
+human_young,OSD-684,GSM7469198,case,sample_name_exact,GSM7469198,YA-NOES-2,isa_source_name,,
+human_young,OSD-684,GSM7469199,case,sample_name_exact,GSM7469199,YA-NOES-3,isa_source_name,,
+human_young,OSD-684,GSM7469191,control,sample_name_exact,GSM7469191,GC-YA-NOES-1,isa_source_name,,
+human_young,OSD-684,GSM7469192,control,sample_name_exact,GSM7469192,GC-YA-NOES-2,isa_source_name,,
+human_young,OSD-684,GSM7469193,control,sample_name_exact,GSM7469193,GC-YA-NOES-3,isa_source_name,,
+human_old,OSD-684,GSM7469200,case,sample_name_exact,GSM7469200,OS-NOES-1,isa_source_name,,
+human_old,OSD-684,GSM7469201,case,sample_name_exact,GSM7469201,OS-NOES-2,isa_source_name,,
+human_old,OSD-684,GSM7469202,case,sample_name_exact,GSM7469202,OS-NOES-3,isa_source_name,,
+human_old,OSD-684,GSM7469194,control,sample_name_exact,GSM7469194,GC-OS-NOES-1,isa_source_name,,
+human_old,OSD-684,GSM7469195,control,sample_name_exact,GSM7469195,GC-OS-NOES-2,isa_source_name,,
+human_old,OSD-684,GSM7469196,control,sample_name_exact,GSM7469196,GC-OS-NOES-3,isa_source_name,,
+skin_243,OSD-243,Mmus_C57-6T_DSKN_FLT_ISS-T_Rep1_F1,case,sample_name_exact,Mmus_C57-6T_DSKN_FLT_ISS-T_Rep1_F1,ISS-T Flight 1,isa_source_name,06-Feb-2018 | 22-May-2018,
+skin_243,OSD-243,Mmus_C57-6T_DSKN_FLT_ISS-T_Rep2_F2,case,sample_name_exact,Mmus_C57-6T_DSKN_FLT_ISS-T_Rep2_F2,ISS-T Flight 2,isa_source_name,06-Feb-2018 | 22-May-2018,
+skin_243,OSD-243,Mmus_C57-6T_DSKN_FLT_ISS-T_Rep3_F3,case,sample_name_exact,Mmus_C57-6T_DSKN_FLT_ISS-T_Rep3_F3,ISS-T Flight 3,isa_source_name,06-Feb-2018 | 22-May-2018,
+skin_243,OSD-243,Mmus_C57-6T_DSKN_FLT_ISS-T_Rep4_F4,case,sample_name_exact,Mmus_C57-6T_DSKN_FLT_ISS-T_Rep4_F4,ISS-T Flight 4,isa_source_name,06-Feb-2018 | 23-May-2018,
+skin_243,OSD-243,Mmus_C57-6T_DSKN_FLT_ISS-T_Rep5_F6,case,sample_name_exact,Mmus_C57-6T_DSKN_FLT_ISS-T_Rep5_F6,ISS-T Flight 6,isa_source_name,06-Feb-2018 | 23-May-2018,
+skin_243,OSD-243,Mmus_C57-6T_DSKN_FLT_ISS-T_Rep6_F7,case,sample_name_exact,Mmus_C57-6T_DSKN_FLT_ISS-T_Rep6_F7,ISS-T Flight 7,isa_source_name,06-Feb-2018 | 24-May-2018,
+skin_243,OSD-243,Mmus_C57-6T_DSKN_FLT_ISS-T_Rep7_F8,case,sample_name_exact,Mmus_C57-6T_DSKN_FLT_ISS-T_Rep7_F8,ISS-T Flight 8,isa_source_name,06-Feb-2018 | 24-May-2018,
+skin_243,OSD-243,Mmus_C57-6T_DSKN_FLT_ISS-T_Rep8_F9,case,sample_name_exact,Mmus_C57-6T_DSKN_FLT_ISS-T_Rep8_F9,ISS-T Flight 9,isa_source_name,06-Feb-2018 | 24-May-2018,
+skin_243,OSD-243,Mmus_C57-6T_DSKN_FLT_ISS-T_Rep9_F10,case,sample_name_exact,Mmus_C57-6T_DSKN_FLT_ISS-T_Rep9_F10,ISS-T Flight 10,isa_source_name,06-Feb-2018 | 24-May-2018,
+skin_243,OSD-243,Mmus_C57-6T_DSKN_GC_ISS-T_Rep1_G1,control,sample_name_exact,Mmus_C57-6T_DSKN_GC_ISS-T_Rep1_G1,ISS-T GC 1,isa_source_name,03-Feb-2018 | 22-May-2018,
+skin_243,OSD-243,Mmus_C57-6T_DSKN_GC_ISS-T_Rep2_G2,control,sample_name_exact,Mmus_C57-6T_DSKN_GC_ISS-T_Rep2_G2,ISS-T GC 2,isa_source_name,03-Feb-2018 | 22-May-2018,
+skin_243,OSD-243,Mmus_C57-6T_DSKN_GC_ISS-T_Rep3_G3,control,sample_name_exact,Mmus_C57-6T_DSKN_GC_ISS-T_Rep3_G3,ISS-T GC 3,isa_source_name,03-Feb-2018 | 22-May-2018,
+skin_243,OSD-243,Mmus_C57-6T_DSKN_GC_ISS-T_Rep4_G4,control,sample_name_exact,Mmus_C57-6T_DSKN_GC_ISS-T_Rep4_G4,ISS-T GC 4,isa_source_name,03-Feb-2018 | 23-May-2018,
+skin_243,OSD-243,Mmus_C57-6T_DSKN_GC_ISS-T_Rep5_G5,control,sample_name_exact,Mmus_C57-6T_DSKN_GC_ISS-T_Rep5_G5,ISS-T GC 5,isa_source_name,03-Feb-2018 | 23-May-2018,
+skin_243,OSD-243,Mmus_C57-6T_DSKN_GC_ISS-T_Rep6_G6,control,sample_name_exact,Mmus_C57-6T_DSKN_GC_ISS-T_Rep6_G6,ISS-T GC 6,isa_source_name,03-Feb-2018 | 23-May-2018,
+skin_243,OSD-243,Mmus_C57-6T_DSKN_GC_ISS-T_Rep7_G7,control,sample_name_exact,Mmus_C57-6T_DSKN_GC_ISS-T_Rep7_G7,ISS-T GC 7,isa_source_name,03-Feb-2018 | 23-May-2018,
+skin_243,OSD-243,Mmus_C57-6T_DSKN_GC_ISS-T_Rep8_G8,control,sample_name_exact,Mmus_C57-6T_DSKN_GC_ISS-T_Rep8_G8,ISS-T GC 8,isa_source_name,03-Feb-2018 | 24-May-2018,
+skin_243,OSD-243,Mmus_C57-6T_DSKN_GC_ISS-T_Rep9_G9,control,sample_name_exact,Mmus_C57-6T_DSKN_GC_ISS-T_Rep9_G9,ISS-T GC 9,isa_source_name,03-Feb-2018 | 24-May-2018,
+skin_243,OSD-243,Mmus_C57-6T_DSKN_GC_ISS-T_Rep10_G10,control,sample_name_exact,Mmus_C57-6T_DSKN_GC_ISS-T_Rep10_G10,ISS-T GC 10,isa_source_name,03-Feb-2018 | 24-May-2018,
+liver_245,OSD-245,Mmus_C57-6T_LVR_FLT_ISS-T_Rep1_F5,case,sample_name_exact,Mmus_C57-6T_LVR_FLT_ISS-T_Rep1_F5,ISS-T Flight 5,isa_source_name,06-Feb-2018 to 09-Feb-2018 | 23-May-2018,
+liver_245,OSD-245,Mmus_C57-6T_LVR_FLT_ISS-T_Rep2_F8,case,sample_name_exact,Mmus_C57-6T_LVR_FLT_ISS-T_Rep2_F8,ISS-T Flight 8,isa_source_name,06-Feb-2018 to 09-Feb-2018 | 24-May-2018,
+liver_245,OSD-245,Mmus_C57-6T_LVR_FLT_ISS-T_Rep3_F9,case,sample_name_exact,Mmus_C57-6T_LVR_FLT_ISS-T_Rep3_F9,ISS-T Flight 9,isa_source_name,06-Feb-2018 to 09-Feb-2018 | 24-May-2018,
+liver_245,OSD-245,Mmus_C57-6T_LVR_FLT_ISS-T_Rep4_F10,case,sample_name_exact,Mmus_C57-6T_LVR_FLT_ISS-T_Rep4_F10,ISS-T Flight 10,isa_source_name,06-Feb-2018 to 09-Feb-2018 | 24-May-2018,
+liver_245,OSD-245,Mmus_C57-6T_LVR_FLT_ISS-T_Rep5_F7,case,sample_name_exact,Mmus_C57-6T_LVR_FLT_ISS-T_Rep5_F7,ISS-T Flight 7,isa_source_name,06-Feb-2018 to 09-Feb-2018 | 23-May-2018,
+liver_245,OSD-245,Mmus_C57-6T_LVR_FLT_ISS-T_Rep6_F1,case,sample_name_exact,Mmus_C57-6T_LVR_FLT_ISS-T_Rep6_F1,ISS-T Flight 1,isa_source_name,06-Feb-2018 to 09-Feb-2018 | 22-May-2018,
+liver_245,OSD-245,Mmus_C57-6T_LVR_FLT_ISS-T_Rep7_F2,case,sample_name_exact,Mmus_C57-6T_LVR_FLT_ISS-T_Rep7_F2,ISS-T Flight 2,isa_source_name,06-Feb-2018 to 09-Feb-2018 | 22-May-2018,
+liver_245,OSD-245,Mmus_C57-6T_LVR_FLT_ISS-T_Rep8_F3,case,sample_name_exact,Mmus_C57-6T_LVR_FLT_ISS-T_Rep8_F3,ISS-T Flight 3,isa_source_name,06-Feb-2018 to 09-Feb-2018 | 15-Dec-2017,
+liver_245,OSD-245,Mmus_C57-6T_LVR_FLT_ISS-T_Rep9_F4,case,sample_name_exact,Mmus_C57-6T_LVR_FLT_ISS-T_Rep9_F4,ISS-T Flight 4,isa_source_name,06-Feb-2018 to 09-Feb-2018 | 23-May-2018,
+liver_245,OSD-245,Mmus_C57-6T_LVR_FLT_ISS-T_Rep10_F6,case,sample_name_exact,Mmus_C57-6T_LVR_FLT_ISS-T_Rep10_F6,ISS-T Flight 6,isa_source_name,06-Feb-2018 to 09-Feb-2018 | 23-May-2018,
+liver_245,OSD-245,Mmus_C57-6T_LVR_GC_ISS-T_Rep1_G4,control,sample_name_exact,Mmus_C57-6T_LVR_GC_ISS-T_Rep1_G4,ISS-T GC 4,isa_source_name,03-Feb-2018 to 06-Feb-2018 | 23-May-2018,
+liver_245,OSD-245,Mmus_C57-6T_LVR_GC_ISS-T_Rep2_G9,control,sample_name_exact,Mmus_C57-6T_LVR_GC_ISS-T_Rep2_G9,ISS-T GC 9,isa_source_name,03-Feb-2018 to 06-Feb-2018 | 24-May-2018,
+liver_245,OSD-245,Mmus_C57-6T_LVR_GC_ISS-T_Rep3_G10,control,sample_name_exact,Mmus_C57-6T_LVR_GC_ISS-T_Rep3_G10,ISS-T GC 10,isa_source_name,03-Feb-2018 to 06-Feb-2018 | 24-May-2018,
+liver_245,OSD-245,Mmus_C57-6T_LVR_GC_ISS-T_Rep4_G7,control,sample_name_exact,Mmus_C57-6T_LVR_GC_ISS-T_Rep4_G7,ISS-T GC 7,isa_source_name,03-Feb-2018 to 06-Feb-2018 | 23-May-2018,
+liver_245,OSD-245,Mmus_C57-6T_LVR_GC_ISS-T_Rep5_G8,control,sample_name_exact,Mmus_C57-6T_LVR_GC_ISS-T_Rep5_G8,ISS-T GC 8,isa_source_name,03-Feb-2018 to 06-Feb-2018 | 24-May-2018,
+liver_245,OSD-245,Mmus_C57-6T_LVR_GC_ISS-T_Rep6_G1,control,sample_name_exact,Mmus_C57-6T_LVR_GC_ISS-T_Rep6_G1,ISS-T GC 1,isa_source_name,03-Feb-2018 to 06-Feb-2018 | 22-May-2018,
+liver_245,OSD-245,Mmus_C57-6T_LVR_GC_ISS-T_Rep7_G2,control,sample_name_exact,Mmus_C57-6T_LVR_GC_ISS-T_Rep7_G2,ISS-T GC 2,isa_source_name,03-Feb-2018 to 06-Feb-2018 | 22-May-2018,
+liver_245,OSD-245,Mmus_C57-6T_LVR_GC_ISS-T_Rep8_G3,control,sample_name_exact,Mmus_C57-6T_LVR_GC_ISS-T_Rep8_G3,ISS-T GC 3,isa_source_name,03-Feb-2018 to 06-Feb-2018 | 22-May-2018,
+liver_245,OSD-245,Mmus_C57-6T_LVR_GC_ISS-T_Rep9_G5,control,sample_name_exact,Mmus_C57-6T_LVR_GC_ISS-T_Rep9_G5,ISS-T GC 5,isa_source_name,03-Feb-2018 to 06-Feb-2018 | 23-May-2018,
+liver_245,OSD-245,Mmus_C57-6T_LVR_GC_ISS-T_Rep10_G6,control,sample_name_exact,Mmus_C57-6T_LVR_GC_ISS-T_Rep10_G6,ISS-T GC 6,isa_source_name,03-Feb-2018 to 06-Feb-2018 | 23-May-2018,
+liver_379,OSD-379,RR8_LVR_FLT_ISS-T_YNG_FI1,case,sample_name_exact,RR8_LVR_FLT_ISS-T_YNG_FI1,FL_ISS_01,isa_source_name,27-Dec-18 to 28-Dec-18 | 27-Dec-18 to 28-Dec-18 and 7-Jan-20 to 9-Jan-20,
+liver_379,OSD-379,RR8_LVR_FLT_ISS-T_YNG_FI2,case,sample_name_exact,RR8_LVR_FLT_ISS-T_YNG_FI2,FL_ISS_02,isa_source_name,27-Dec-18 to 28-Dec-18 | 27-Dec-18 to 28-Dec-18 and 7-Jan-20 to 9-Jan-20,
+liver_379,OSD-379,RR8_LVR_FLT_ISS-T_YNG_FI3,case,sample_name_exact,RR8_LVR_FLT_ISS-T_YNG_FI3,FL_ISS_03,isa_source_name,27-Dec-18 to 28-Dec-18 | 27-Dec-18 to 28-Dec-18 and 7-Jan-20 to 9-Jan-20,
+liver_379,OSD-379,RR8_LVR_FLT_ISS-T_YNG_FI4,case,sample_name_exact,RR8_LVR_FLT_ISS-T_YNG_FI4,FL_ISS_04,isa_source_name,27-Dec-18 to 28-Dec-18 | 27-Dec-18 to 28-Dec-18 and 7-Jan-20 to 9-Jan-20,
+liver_379,OSD-379,RR8_LVR_FLT_ISS-T_YNG_FI5,case,sample_name_exact,RR8_LVR_FLT_ISS-T_YNG_FI5,FL_ISS_05,isa_source_name,27-Dec-18 to 28-Dec-18 | 27-Dec-18 to 28-Dec-18 and 7-Jan-20 to 9-Jan-20,
+liver_379,OSD-379,RR8_LVR_FLT_ISS-T_YNG_FI6,case,sample_name_exact,RR8_LVR_FLT_ISS-T_YNG_FI6,FL_ISS_06,isa_source_name,27-Dec-18 to 28-Dec-18 | 27-Dec-18 to 28-Dec-18 and 7-Jan-20 to 9-Jan-20,
+liver_379,OSD-379,RR8_LVR_FLT_ISS-T_YNG_FI7,case,sample_name_exact,RR8_LVR_FLT_ISS-T_YNG_FI7,FL_ISS_07,isa_source_name,27-Dec-18 to 28-Dec-18 | 27-Dec-18 to 28-Dec-18 and 7-Jan-20 to 9-Jan-20,
+liver_379,OSD-379,RR8_LVR_FLT_ISS-T_YNG_FI8,case,sample_name_exact,RR8_LVR_FLT_ISS-T_YNG_FI8,FL_ISS_08,isa_source_name,27-Dec-18 to 28-Dec-18 | 27-Dec-18 to 28-Dec-18 and 7-Jan-20 to 9-Jan-20,
+liver_379,OSD-379,RR8_LVR_FLT_ISS-T_YNG_FI9,case,sample_name_exact,RR8_LVR_FLT_ISS-T_YNG_FI9,FL_ISS_09,isa_source_name,27-Dec-18 to 28-Dec-18 | 27-Dec-18 to 28-Dec-18 and 7-Jan-20 to 9-Jan-20,
+liver_379,OSD-379,RR8_LVR_FLT_ISS-T_YNG_FI10,case,sample_name_exact,RR8_LVR_FLT_ISS-T_YNG_FI10,FL_ISS_10,isa_source_name,27-Dec-18 to 28-Dec-18 | 27-Dec-18 to 28-Dec-18 and 7-Jan-20 to 9-Jan-20,
+liver_379,OSD-379,RR8_LVR_GC_ISS-T_YNG_GI1,control,sample_name_exact,RR8_LVR_GC_ISS-T_YNG_GI1,HC_ISS_01,isa_source_name,29-Dec-18 | 29-Dec-18 and 7-Jan-20 to 9-Jan-20,
+liver_379,OSD-379,RR8_LVR_GC_ISS-T_YNG_GI2,control,sample_name_exact,RR8_LVR_GC_ISS-T_YNG_GI2,HC_ISS_02,isa_source_name,29-Dec-18 | 29-Dec-18 and 7-Jan-20 to 9-Jan-20,
+liver_379,OSD-379,RR8_LVR_GC_ISS-T_YNG_GI3,control,sample_name_exact,RR8_LVR_GC_ISS-T_YNG_GI3,HC_ISS_03,isa_source_name,29-Dec-18 | 29-Dec-18 and 7-Jan-20 to 9-Jan-20,
+liver_379,OSD-379,RR8_LVR_GC_ISS-T_YNG_GI4,control,sample_name_exact,RR8_LVR_GC_ISS-T_YNG_GI4,HC_ISS_04,isa_source_name,29-Dec-18 | 29-Dec-18 and 7-Jan-20 to 9-Jan-20,
+liver_379,OSD-379,RR8_LVR_GC_ISS-T_YNG_GI5,control,sample_name_exact,RR8_LVR_GC_ISS-T_YNG_GI5,HC_ISS_05,isa_source_name,29-Dec-18 | 29-Dec-18 and 7-Jan-20 to 9-Jan-20,
+liver_379,OSD-379,RR8_LVR_GC_ISS-T_YNG_GI6,control,sample_name_exact,RR8_LVR_GC_ISS-T_YNG_GI6,HC_ISS_06,isa_source_name,29-Dec-18 | 29-Dec-18 and 7-Jan-20 to 9-Jan-20,
+liver_379,OSD-379,RR8_LVR_GC_ISS-T_YNG_GI7,control,sample_name_exact,RR8_LVR_GC_ISS-T_YNG_GI7,HC_ISS_07,isa_source_name,29-Dec-18 | 29-Dec-18 and 7-Jan-20 to 9-Jan-20,
+liver_379,OSD-379,RR8_LVR_GC_ISS-T_YNG_GI8,control,sample_name_exact,RR8_LVR_GC_ISS-T_YNG_GI8,HC_ISS_08,isa_source_name,29-Dec-18 | 29-Dec-18 and 7-Jan-20 to 9-Jan-20,
+liver_379,OSD-379,RR8_LVR_GC_ISS-T_YNG_GI9,control,sample_name_exact,RR8_LVR_GC_ISS-T_YNG_GI9,HC_ISS_09,isa_source_name,29-Dec-18 | 29-Dec-18 and 7-Jan-20 to 9-Jan-20,
+liver_379,OSD-379,RR8_LVR_GC_ISS-T_YNG_GI10,control,sample_name_exact,RR8_LVR_GC_ISS-T_YNG_GI10,HC_ISS_10,isa_source_name,29-Dec-18 | 29-Dec-18 and 7-Jan-20 to 9-Jan-20,

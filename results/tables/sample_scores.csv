@@ -1,0 +1,201 @@
+signature,key,sample_id,unit_id,group,condition_original,score
+S1,quad_326,SRR11148757,RR-4_NSF9-W,Space flight,Space.Flight,0.4127482239064684
+S1,quad_326,SRR11148758,RR-4_NSF8-W,Space flight,Space.Flight,0.3439294453599938
+S1,quad_326,SRR11148759,RR-4_NSF6-W,Space flight,Space.Flight,-0.002122206597468684
+S1,quad_326,SRR11148760,RR-4_NSF4-W,Space flight,Space.Flight,0.21205067869359934
+S1,quad_326,SRR11148753,RR-4_NSG5-W,Ground control,Ground.Control,-0.43507868027203117
+S1,quad_326,SRR11148754,RR-4_NSG4-W,Ground control,Ground.Control,-0.08128345922219463
+S1,quad_326,SRR11148755,RR-4_NSG3-W,Ground control,Ground.Control,-0.11988505028064628
+S1,quad_326,SRR11148756,RR-4_NSG2-W,Ground control,Ground.Control,-0.3303589515877195
+S2,quad_326,SRR11148757,RR-4_NSF9-W,Space flight,Space.Flight,0.1369021074657749
+S2,quad_326,SRR11148758,RR-4_NSF8-W,Space flight,Space.Flight,0.18489195365443525
+S2,quad_326,SRR11148759,RR-4_NSF6-W,Space flight,Space.Flight,-0.16165424999823408
+S2,quad_326,SRR11148760,RR-4_NSF4-W,Space flight,Space.Flight,0.3722290935849294
+S2,quad_326,SRR11148753,RR-4_NSG5-W,Ground control,Ground.Control,-0.2536597485529687
+S2,quad_326,SRR11148754,RR-4_NSG4-W,Ground control,Ground.Control,-0.05576253518848183
+S2,quad_326,SRR11148755,RR-4_NSG3-W,Ground control,Ground.Control,0.05021905581267453
+S2,quad_326,SRR11148756,RR-4_NSG2-W,Ground control,Ground.Control,-0.2731656767781297
+S3,quad_326,SRR11148757,RR-4_NSF9-W,Space flight,Space.Flight,0.07666848712634888
+S3,quad_326,SRR11148758,RR-4_NSF8-W,Space flight,Space.Flight,0.17571317755135576
+S3,quad_326,SRR11148759,RR-4_NSF6-W,Space flight,Space.Flight,-0.16244048268217828
+S3,quad_326,SRR11148760,RR-4_NSF4-W,Space flight,Space.Flight,0.3284667143129817
+S3,quad_326,SRR11148753,RR-4_NSG5-W,Ground control,Ground.Control,-0.18768752299830624
+S3,quad_326,SRR11148754,RR-4_NSG4-W,Ground control,Ground.Control,-0.03804839259601906
+S3,quad_326,SRR11148755,RR-4_NSG3-W,Ground control,Ground.Control,0.07271445394749479
+S3,quad_326,SRR11148756,RR-4_NSG2-W,Ground control,Ground.Control,-0.2653864346616766
+S1_noclock,quad_326,SRR11148757,RR-4_NSF9-W,Space flight,Space.Flight,0.3956372278631404
+S1_noclock,quad_326,SRR11148758,RR-4_NSF8-W,Space flight,Space.Flight,0.3334167184460382
+S1_noclock,quad_326,SRR11148759,RR-4_NSF6-W,Space flight,Space.Flight,0.017022300733954943
+S1_noclock,quad_326,SRR11148760,RR-4_NSF4-W,Space flight,Space.Flight,0.1598554771331988
+S1_noclock,quad_326,SRR11148753,RR-4_NSG5-W,Ground control,Ground.Control,-0.39413510897041765
+S1_noclock,quad_326,SRR11148754,RR-4_NSG4-W,Ground control,Ground.Control,-0.06363627998922917
+S1_noclock,quad_326,SRR11148755,RR-4_NSG3-W,Ground control,Ground.Control,-0.13372649384105373
+S1_noclock,quad_326,SRR11148756,RR-4_NSG2-W,Ground control,Ground.Control,-0.31443384137563074
+S1,soleus_770,RR23_R-SLS_FLT_F1_techrep1,RR-23_F1,Space flight,Space.Flight,0.027923887426855906
+S1,soleus_770,RR23_R-SLS_FLT_F2,RR-23_F2,Space flight,Space.Flight,-0.056265657414194425
+S1,soleus_770,RR23_R-SLS_FLT_F3,RR-23_F3,Space flight,Space.Flight,-0.1622073749058492
+S1,soleus_770,RR23_R-SLS_FLT_F4,RR-23_F4,Space flight,Space.Flight,0.2600750039626142
+S1,soleus_770,RR23_R-SLS_FLT_F5,RR-23_F5,Space flight,Space.Flight,-0.12937247678287392
+S1,soleus_770,RR23_R-SLS_FLT_F6,RR-23_F6,Space flight,Space.Flight,-0.14577607653172436
+S1,soleus_770,RR23_R-SLS_FLT_F7,RR-23_F7,Space flight,Space.Flight,0.1895693129356995
+S1,soleus_770,RR23_R-SLS_FLT_F8,RR-23_F8,Space flight,Space.Flight,-0.04432730464266775
+S1,soleus_770,RR23_R-SLS_FLT_F9,RR-23_F9,Space flight,Space.Flight,0.07077524242428915
+S1,soleus_770,RR23_R-SLS_GC_G1_techrep1,RR-23_GC1,Habitat ground control,Ground.Control,-0.13586258656139674
+S1,soleus_770,RR23_R-SLS_GC_G2,RR-23_GC2,Habitat ground control,Ground.Control,-0.10322439550582599
+S1,soleus_770,RR23_R-SLS_GC_G3,RR-23_GC3,Habitat ground control,Ground.Control,0.047716392179643144
+S1,soleus_770,RR23_R-SLS_GC_G4,RR-23_GC4,Habitat ground control,Ground.Control,-0.039002507859234994
+S1,soleus_770,RR23_R-SLS_GC_G5,RR-23_GC5,Habitat ground control,Ground.Control,-0.43402883222396144
+S1,soleus_770,RR23_R-SLS_GC_G6,RR-23_GC6,Habitat ground control,Ground.Control,0.07778300987967146
+S1,soleus_770,RR23_R-SLS_GC_G7,RR-23_GC7,Habitat ground control,Ground.Control,0.0828712591391625
+S1,soleus_770,RR23_R-SLS_GC_G8,RR-23_GC8,Habitat ground control,Ground.Control,0.3622504064729612
+S1,soleus_770,RR23_R-SLS_GC_G9,RR-23_GC9,Habitat ground control,Ground.Control,0.1311026980068389
+S2,soleus_770,RR23_R-SLS_FLT_F1_techrep1,RR-23_F1,Space flight,Space.Flight,0.10872934000378448
+S2,soleus_770,RR23_R-SLS_FLT_F2,RR-23_F2,Space flight,Space.Flight,-0.00747747379846415
+S2,soleus_770,RR23_R-SLS_FLT_F3,RR-23_F3,Space flight,Space.Flight,0.14252464044973515
+S2,soleus_770,RR23_R-SLS_FLT_F4,RR-23_F4,Space flight,Space.Flight,0.2281578526303005
+S2,soleus_770,RR23_R-SLS_FLT_F5,RR-23_F5,Space flight,Space.Flight,0.0017270568433724143
+S2,soleus_770,RR23_R-SLS_FLT_F6,RR-23_F6,Space flight,Space.Flight,0.038798603194119353
+S2,soleus_770,RR23_R-SLS_FLT_F7,RR-23_F7,Space flight,Space.Flight,0.21664754408522824
+S2,soleus_770,RR23_R-SLS_FLT_F8,RR-23_F8,Space flight,Space.Flight,-0.11426460064762875
+S2,soleus_770,RR23_R-SLS_FLT_F9,RR-23_F9,Space flight,Space.Flight,0.14631074585623707
+S2,soleus_770,RR23_R-SLS_GC_G1_techrep1,RR-23_GC1,Habitat ground control,Ground.Control,-0.09980129053665868
+S2,soleus_770,RR23_R-SLS_GC_G2,RR-23_GC2,Habitat ground control,Ground.Control,-0.0912647797112396
+S2,soleus_770,RR23_R-SLS_GC_G3,RR-23_GC3,Habitat ground control,Ground.Control,0.07672877104282637
+S2,soleus_770,RR23_R-SLS_GC_G4,RR-23_GC4,Habitat ground control,Ground.Control,-0.2772274348216082
+S2,soleus_770,RR23_R-SLS_GC_G5,RR-23_GC5,Habitat ground control,Ground.Control,-0.1713878132239492
+S2,soleus_770,RR23_R-SLS_GC_G6,RR-23_GC6,Habitat ground control,Ground.Control,-0.19104012704767945
+S2,soleus_770,RR23_R-SLS_GC_G7,RR-23_GC7,Habitat ground control,Ground.Control,-0.03765319527909439
+S2,soleus_770,RR23_R-SLS_GC_G8,RR-23_GC8,Habitat ground control,Ground.Control,0.11254729939787923
+S2,soleus_770,RR23_R-SLS_GC_G9,RR-23_GC9,Habitat ground control,Ground.Control,-0.08205513843715569
+S3,soleus_770,RR23_R-SLS_FLT_F1_techrep1,RR-23_F1,Space flight,Space.Flight,0.012844168213152799
+S3,soleus_770,RR23_R-SLS_FLT_F2,RR-23_F2,Space flight,Space.Flight,-0.119519482993383
+S3,soleus_770,RR23_R-SLS_FLT_F3,RR-23_F3,Space flight,Space.Flight,0.13182676166875276
+S3,soleus_770,RR23_R-SLS_FLT_F4,RR-23_F4,Space flight,Space.Flight,0.13088475763598484
+S3,soleus_770,RR23_R-SLS_FLT_F5,RR-23_F5,Space flight,Space.Flight,-0.08145894284319229
+S3,soleus_770,RR23_R-SLS_FLT_F6,RR-23_F6,Space flight,Space.Flight,0.02222904513053863
+S3,soleus_770,RR23_R-SLS_FLT_F7,RR-23_F7,Space flight,Space.Flight,0.11450925245317618
+S3,soleus_770,RR23_R-SLS_FLT_F8,RR-23_F8,Space flight,Space.Flight,-0.1655216267667843
+S3,soleus_770,RR23_R-SLS_FLT_F9,RR-23_F9,Space flight,Space.Flight,0.08052511748984664
+S3,soleus_770,RR23_R-SLS_GC_G1_techrep1,RR-23_GC1,Habitat ground control,Ground.Control,0.03730601662817904
+S3,soleus_770,RR23_R-SLS_GC_G2,RR-23_GC2,Habitat ground control,Ground.Control,-0.034370101951354495
+S3,soleus_770,RR23_R-SLS_GC_G3,RR-23_GC3,Habitat ground control,Ground.Control,0.1269592618718986
+S3,soleus_770,RR23_R-SLS_GC_G4,RR-23_GC4,Habitat ground control,Ground.Control,-0.16375444502741726
+S3,soleus_770,RR23_R-SLS_GC_G5,RR-23_GC5,Habitat ground control,Ground.Control,-0.08921440852492069
+S3,soleus_770,RR23_R-SLS_GC_G6,RR-23_GC6,Habitat ground control,Ground.Control,-0.12260282647986674
+S3,soleus_770,RR23_R-SLS_GC_G7,RR-23_GC7,Habitat ground control,Ground.Control,-0.00960453158463688
+S3,soleus_770,RR23_R-SLS_GC_G8,RR-23_GC8,Habitat ground control,Ground.Control,0.16725232983882546
+S3,soleus_770,RR23_R-SLS_GC_G9,RR-23_GC9,Habitat ground control,Ground.Control,-0.038290344758795815
+S1_noclock,soleus_770,RR23_R-SLS_FLT_F1_techrep1,RR-23_F1,Space flight,Space.Flight,0.004683836781340758
+S1_noclock,soleus_770,RR23_R-SLS_FLT_F2,RR-23_F2,Space flight,Space.Flight,-0.08022798383346881
+S1_noclock,soleus_770,RR23_R-SLS_FLT_F3,RR-23_F3,Space flight,Space.Flight,-0.2249457452726808
+S1_noclock,soleus_770,RR23_R-SLS_FLT_F4,RR-23_F4,Space flight,Space.Flight,0.2342070353464198
+S1_noclock,soleus_770,RR23_R-SLS_FLT_F5,RR-23_F5,Space flight,Space.Flight,-0.19526291070340687
+S1_noclock,soleus_770,RR23_R-SLS_FLT_F6,RR-23_F6,Space flight,Space.Flight,-0.17895201769261468
+S1_noclock,soleus_770,RR23_R-SLS_FLT_F7,RR-23_F7,Space flight,Space.Flight,0.15098201503500705
+S1_noclock,soleus_770,RR23_R-SLS_FLT_F8,RR-23_F8,Space flight,Space.Flight,-0.057107283200804826
+S1_noclock,soleus_770,RR23_R-SLS_FLT_F9,RR-23_F9,Space flight,Space.Flight,0.04057539010723787
+S1_noclock,soleus_770,RR23_R-SLS_GC_G1_techrep1,RR-23_GC1,Habitat ground control,Ground.Control,-0.06849768125170096
+S1_noclock,soleus_770,RR23_R-SLS_GC_G2,RR-23_GC2,Habitat ground control,Ground.Control,-0.061052257269104425
+S1_noclock,soleus_770,RR23_R-SLS_GC_G3,RR-23_GC3,Habitat ground control,Ground.Control,0.12066432382807288
+S1_noclock,soleus_770,RR23_R-SLS_GC_G4,RR-23_GC4,Habitat ground control,Ground.Control,0.035770234653745465
+S1_noclock,soleus_770,RR23_R-SLS_GC_G5,RR-23_GC5,Habitat ground control,Ground.Control,-0.4438355804639917
+S1_noclock,soleus_770,RR23_R-SLS_GC_G6,RR-23_GC6,Habitat ground control,Ground.Control,0.11391574435925259
+S1_noclock,soleus_770,RR23_R-SLS_GC_G7,RR-23_GC7,Habitat ground control,Ground.Control,0.058057071601034856
+S1_noclock,soleus_770,RR23_R-SLS_GC_G8,RR-23_GC8,Habitat ground control,Ground.Control,0.40571179183005723
+S1_noclock,soleus_770,RR23_R-SLS_GC_G9,RR-23_GC9,Habitat ground control,Ground.Control,0.14531401614561104
+S1,quad_666,RR23_R-Quad_FLT_F1_techrep1,RR-23_F1,Space flight,Space.Flight,0.06293316625610289
+S1,quad_666,RR23_R-Quad_FLT_F2,RR-23_F2,Space flight,Space.Flight,0.04239899296353352
+S1,quad_666,RR23_R-Quad_FLT_F3,RR-23_F3,Space flight,Space.Flight,0.03433912734144204
+S1,quad_666,RR23_R-Quad_FLT_F4,RR-23_F4,Space flight,Space.Flight,0.07025059125359413
+S1,quad_666,RR23_R-Quad_FLT_F5,RR-23_F5,Space flight,Space.Flight,-0.1501741138920633
+S1,quad_666,RR23_R-Quad_FLT_F6,RR-23_F6,Space flight,Space.Flight,-0.24775520126595807
+S1,quad_666,RR23_R-Quad_FLT_F7,RR-23_F7,Space flight,Space.Flight,-0.00047881387324438633
+S1,quad_666,RR23_R-Quad_FLT_F8,RR-23_F8,Space flight,Space.Flight,-0.5667550080601306
+S1,quad_666,RR23_R-Quad_FLT_F9,RR-23_F9,Space flight,Space.Flight,0.0822150529697107
+S1,quad_666,RR23_R-Quad_GC_G1_techrep1,RR-23_GC1,Habitat ground control,Ground.Control,0.2255654557024683
+S1,quad_666,RR23_R-Quad_GC_G2,RR-23_GC2,Habitat ground control,Ground.Control,-0.08012991263006411
+S1,quad_666,RR23_R-Quad_GC_G3,RR-23_GC3,Habitat ground control,Ground.Control,-0.2405072112946152
+S1,quad_666,RR23_R-Quad_GC_G4,RR-23_GC4,Habitat ground control,Ground.Control,-0.08726367473501855
+S1,quad_666,RR23_R-Quad_GC_G5,RR-23_GC5,Habitat ground control,Ground.Control,0.18792498187170564
+S1,quad_666,RR23_R-Quad_GC_G6,RR-23_GC6,Habitat ground control,Ground.Control,-0.19407409861673458
+S1,quad_666,RR23_R-Quad_GC_G7,RR-23_GC7,Habitat ground control,Ground.Control,-0.007728060906563975
+S1,quad_666,RR23_R-Quad_GC_G8,RR-23_GC8,Habitat ground control,Ground.Control,0.36483183042365086
+S1,quad_666,RR23_R-Quad_GC_G9,RR-23_GC9,Habitat ground control,Ground.Control,0.5044068964921822
+S2,quad_666,RR23_R-Quad_FLT_F1_techrep1,RR-23_F1,Space flight,Space.Flight,-0.08881710077589614
+S2,quad_666,RR23_R-Quad_FLT_F2,RR-23_F2,Space flight,Space.Flight,-0.06452765170911974
+S2,quad_666,RR23_R-Quad_FLT_F3,RR-23_F3,Space flight,Space.Flight,0.022367918941091157
+S2,quad_666,RR23_R-Quad_FLT_F4,RR-23_F4,Space flight,Space.Flight,0.0795449546870071
+S2,quad_666,RR23_R-Quad_FLT_F5,RR-23_F5,Space flight,Space.Flight,-0.18202852981131248
+S2,quad_666,RR23_R-Quad_FLT_F6,RR-23_F6,Space flight,Space.Flight,-0.0014079750142030217
+S2,quad_666,RR23_R-Quad_FLT_F7,RR-23_F7,Space flight,Space.Flight,0.04032752629104928
+S2,quad_666,RR23_R-Quad_FLT_F8,RR-23_F8,Space flight,Space.Flight,-0.4389238960671693
+S2,quad_666,RR23_R-Quad_FLT_F9,RR-23_F9,Space flight,Space.Flight,-0.16445364815844943
+S2,quad_666,RR23_R-Quad_GC_G1_techrep1,RR-23_GC1,Habitat ground control,Ground.Control,0.12685691359187348
+S2,quad_666,RR23_R-Quad_GC_G2,RR-23_GC2,Habitat ground control,Ground.Control,-0.01512363669216785
+S2,quad_666,RR23_R-Quad_GC_G3,RR-23_GC3,Habitat ground control,Ground.Control,0.20952728751309568
+S2,quad_666,RR23_R-Quad_GC_G4,RR-23_GC4,Habitat ground control,Ground.Control,0.07641320309886786
+S2,quad_666,RR23_R-Quad_GC_G5,RR-23_GC5,Habitat ground control,Ground.Control,-0.06945828662466041
+S2,quad_666,RR23_R-Quad_GC_G6,RR-23_GC6,Habitat ground control,Ground.Control,0.0722092023667418
+S2,quad_666,RR23_R-Quad_GC_G7,RR-23_GC7,Habitat ground control,Ground.Control,0.15997404509792865
+S2,quad_666,RR23_R-Quad_GC_G8,RR-23_GC8,Habitat ground control,Ground.Control,0.12866921306613063
+S2,quad_666,RR23_R-Quad_GC_G9,RR-23_GC9,Habitat ground control,Ground.Control,0.1088504601991978
+S3,quad_666,RR23_R-Quad_FLT_F1_techrep1,RR-23_F1,Space flight,Space.Flight,-0.1418558736547403
+S3,quad_666,RR23_R-Quad_FLT_F2,RR-23_F2,Space flight,Space.Flight,-0.05919112413886345
+S3,quad_666,RR23_R-Quad_FLT_F3,RR-23_F3,Space flight,Space.Flight,0.007646630592741496
+S3,quad_666,RR23_R-Quad_FLT_F4,RR-23_F4,Space flight,Space.Flight,0.01765671246611879
+S3,quad_666,RR23_R-Quad_FLT_F5,RR-23_F5,Space flight,Space.Flight,-0.25815299504788003
+S3,quad_666,RR23_R-Quad_FLT_F6,RR-23_F6,Space flight,Space.Flight,0.0339412922437748
+S3,quad_666,RR23_R-Quad_FLT_F7,RR-23_F7,Space flight,Space.Flight,-0.06824164700283727
+S3,quad_666,RR23_R-Quad_FLT_F8,RR-23_F8,Space flight,Space.Flight,-0.5246659300357898
+S3,quad_666,RR23_R-Quad_FLT_F9,RR-23_F9,Space flight,Space.Flight,-0.30542824986765504
+S3,quad_666,RR23_R-Quad_GC_G1_techrep1,RR-23_GC1,Habitat ground control,Ground.Control,0.24455396279917155
+S3,quad_666,RR23_R-Quad_GC_G2,RR-23_GC2,Habitat ground control,Ground.Control,0.032060014189781966
+S3,quad_666,RR23_R-Quad_GC_G3,RR-23_GC3,Habitat ground control,Ground.Control,0.30327626745594893
+S3,quad_666,RR23_R-Quad_GC_G4,RR-23_GC4,Habitat ground control,Ground.Control,0.17674551861104423
+S3,quad_666,RR23_R-Quad_GC_G5,RR-23_GC5,Habitat ground control,Ground.Control,-0.11803909196271256
+S3,quad_666,RR23_R-Quad_GC_G6,RR-23_GC6,Habitat ground control,Ground.Control,0.16871594887293673
+S3,quad_666,RR23_R-Quad_GC_G7,RR-23_GC7,Habitat ground control,Ground.Control,0.2842486479780073
+S3,quad_666,RR23_R-Quad_GC_G8,RR-23_GC8,Habitat ground control,Ground.Control,0.15851056637313737
+S3,quad_666,RR23_R-Quad_GC_G9,RR-23_GC9,Habitat ground control,Ground.Control,0.04821935012782112
+S1_noclock,quad_666,RR23_R-Quad_FLT_F1_techrep1,RR-23_F1,Space flight,Space.Flight,0.01969094089573568
+S1_noclock,quad_666,RR23_R-Quad_FLT_F2,RR-23_F2,Space flight,Space.Flight,0.0017101899346504703
+S1_noclock,quad_666,RR23_R-Quad_FLT_F3,RR-23_F3,Space flight,Space.Flight,-0.008923500815995229
+S1_noclock,quad_666,RR23_R-Quad_FLT_F4,RR-23_F4,Space flight,Space.Flight,-0.002547201746714652
+S1_noclock,quad_666,RR23_R-Quad_FLT_F5,RR-23_F5,Space flight,Space.Flight,-0.19309868011429768
+S1_noclock,quad_666,RR23_R-Quad_FLT_F6,RR-23_F6,Space flight,Space.Flight,-0.2741235693948508
+S1_noclock,quad_666,RR23_R-Quad_FLT_F7,RR-23_F7,Space flight,Space.Flight,-0.029221779207083697
+S1_noclock,quad_666,RR23_R-Quad_FLT_F8,RR-23_F8,Space flight,Space.Flight,-0.5848824627639522
+S1_noclock,quad_666,RR23_R-Quad_FLT_F9,RR-23_F9,Space flight,Space.Flight,0.06400389917682324
+S1_noclock,quad_666,RR23_R-Quad_GC_G1_techrep1,RR-23_GC1,Habitat ground control,Ground.Control,0.3218192335826351
+S1_noclock,quad_666,RR23_R-Quad_GC_G2,RR-23_GC2,Habitat ground control,Ground.Control,-0.027166865825619065
+S1_noclock,quad_666,RR23_R-Quad_GC_G3,RR-23_GC3,Habitat ground control,Ground.Control,-0.19374465079288425
+S1_noclock,quad_666,RR23_R-Quad_GC_G4,RR-23_GC4,Habitat ground control,Ground.Control,-0.01681954668764517
+S1_noclock,quad_666,RR23_R-Quad_GC_G5,RR-23_GC5,Habitat ground control,Ground.Control,0.22500922846629462
+S1_noclock,quad_666,RR23_R-Quad_GC_G6,RR-23_GC6,Habitat ground control,Ground.Control,-0.17855360677493753
+S1_noclock,quad_666,RR23_R-Quad_GC_G7,RR-23_GC7,Habitat ground control,Ground.Control,-0.02158885702665887
+S1_noclock,quad_666,RR23_R-Quad_GC_G8,RR-23_GC8,Habitat ground control,Ground.Control,0.38032125752044404
+S1_noclock,quad_666,RR23_R-Quad_GC_G9,RR-23_GC9,Habitat ground control,Ground.Control,0.5181159715740526
+S1,hlu_876,GSM7594883,GSM7594883,Hindlimb unloaded,Hindlimb.Unloaded,-0.14663626584970907
+S1,hlu_876,GSM7594884,GSM7594884,Hindlimb unloaded,Hindlimb.Unloaded,-0.23402362439925697
+S1,hlu_876,GSM7594876,GSM7594876,Normally loaded,Normally.Loaded.Control,0.06623833324527233
+S1,hlu_876,GSM7594877,GSM7594877,Normally loaded,Normally.Loaded.Control,0.07822449235651523
+S1,hlu_876,GSM7594878,GSM7594878,Normally loaded,Normally.Loaded.Control,0.16662840053106712
+S1,hlu_876,GSM7594879,GSM7594879,Normally loaded,Normally.Loaded.Control,0.06956866411610801
+S2,hlu_876,GSM7594883,GSM7594883,Hindlimb unloaded,Hindlimb.Unloaded,-0.04410905883661452
+S2,hlu_876,GSM7594884,GSM7594884,Hindlimb unloaded,Hindlimb.Unloaded,-0.2794482235695058
+S2,hlu_876,GSM7594876,GSM7594876,Normally loaded,Normally.Loaded.Control,0.06357526265244372
+S2,hlu_876,GSM7594877,GSM7594877,Normally loaded,Normally.Loaded.Control,0.06931615044954052
+S2,hlu_876,GSM7594878,GSM7594878,Normally loaded,Normally.Loaded.Control,0.12408969423128724
+S2,hlu_876,GSM7594879,GSM7594879,Normally loaded,Normally.Loaded.Control,0.06657617507284654
+S3,hlu_876,GSM7594883,GSM7594883,Hindlimb unloaded,Hindlimb.Unloaded,-0.15684098580204991
+S3,hlu_876,GSM7594884,GSM7594884,Hindlimb unloaded,Hindlimb.Unloaded,-0.3641688940201803
+S3,hlu_876,GSM7594876,GSM7594876,Normally loaded,Normally.Loaded.Control,0.1645722750240275
+S3,hlu_876,GSM7594877,GSM7594877,Normally loaded,Normally.Loaded.Control,0.166185507318603
+S3,hlu_876,GSM7594878,GSM7594878,Normally loaded,Normally.Loaded.Control,0.12219804267921765
+S3,hlu_876,GSM7594879,GSM7594879,Normally loaded,Normally.Loaded.Control,0.06805405480037906
+S1_noclock,hlu_876,GSM7594883,GSM7594883,Hindlimb unloaded,Hindlimb.Unloaded,-0.15493934174469226
+S1_noclock,hlu_876,GSM7594884,GSM7594884,Hindlimb unloaded,Hindlimb.Unloaded,-0.20866685318785216
+S1_noclock,hlu_876,GSM7594876,GSM7594876,Normally loaded,Normally.Loaded.Control,0.0750746043417515
+S1_noclock,hlu_876,GSM7594877,GSM7594877,Normally loaded,Normally.Loaded.Control,0.04325771983700724
+S1_noclock,hlu_876,GSM7594878,GSM7594878,Normally loaded,Normally.Loaded.Control,0.15680365429431517
+S1_noclock,hlu_876,GSM7594879,GSM7594879,Normally loaded,Normally.Loaded.Control,0.08847021645946727
